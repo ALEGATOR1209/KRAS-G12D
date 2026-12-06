@@ -15,3 +15,5 @@ __pycache__/
 # Model weights, oracle assets and generated designs
 data_path/
 runs/
+
+*.yaml
