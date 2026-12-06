@@ -1,0 +1,18 @@
+[project]
+name = "sbdd-project"
+version = "0.1.0"
+description = ""
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    "rfd4-proteina[all-cuda13]==0.0.3",
+    "ipykernel>=6.31.0,<7",
+]
+
+[tool.uv]
+# This project is a workspace of notebooks and scripts, not an installable package.
+package = false
+
+# NOTE: do not install with a bare `uv sync` or `uv pip install -r pyproject.toml`.
+# torch must be resolved against the CUDA 13 PyTorch index, which requires the
+# `--torch-backend cu132` flag. Use ./setup.sh, which passes it.
