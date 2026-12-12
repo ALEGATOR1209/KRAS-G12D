@@ -165,8 +165,12 @@ if [[ "$download_weights" == true || "$with_benchmarks" == true || "$with_of3" =
 fi
 
 if [[ "$download_weights" == true ]]; then
+    # Locate the packaged configs WITHOUT importing rfproteina: importing it pulls in
+    # cuEquivariance, which prints a "GPU information: ..." banner to stdout that would
+    # be captured here and corrupt the path. find_spec does not execute __init__.py.
     packaged_config="$("$venv_python" -c \
-        'import pathlib, rfproteina; print(pathlib.Path(rfproteina.__file__).parent / "configs" / "inference.yaml")')"
+        'import importlib.util, pathlib; print(pathlib.Path(importlib.util.find_spec("rfproteina").origin).parent / "configs" / "inference.yaml")' \
+        | tail -n 1)"
     hf_repo="$(sed -n 's/^hf_ckpt_path: *\([^ #]*\).*/\1/p' "$packaged_config")"
     hf_revision="$(sed -n 's/^hf_ckpt_revision: *\([^ #]*\).*/\1/p' "$packaged_config")"
     case "$hf_repo" in ""|null|"~") hf_repo="nvidia/RFD4-Proteina" ;; esac
