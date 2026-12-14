@@ -1,0 +1,2807 @@
+data_peptide_binder_134_apo_af3_apo_refolded.cif
+#
+_entry.id       peptide_binder_134_apo_af3_apo_refolded.cif
+_entry.author   unknown_user
+_entry.date     2026-12-10
+_entry.time     17:33:45
+#
+_entity.id                 3
+_entity.type               polymer
+_entity.pdbx_description   .
+#
+_entity_poly.entity_id                      3
+_entity_poly.type                           polypeptide(L)
+_entity_poly.nstd_linkage                   no
+_entity_poly.nstd_monomer                   no
+_entity_poly.pdbx_seq_one_letter_code       ELESLHEQIAALRTQWDQLVDQSGAEVENTLRSIQDQMGDLLAQLTEDEAMTYWEAMDKAA
+_entity_poly.pdbx_seq_one_letter_code_can   ELESLHEQIAALRTQWDQLVDQSGAEVENTLRSIQDQMGDLLAQLTEDEAMTYWEAMDKAA
+_entity_poly.pdbx_strand_id                 D
+_entity_poly.pdbx_target_identifier         ?
+#
+loop_
+_entity_poly_seq.entity_id 
+_entity_poly_seq.hetero 
+_entity_poly_seq.mon_id 
+_entity_poly_seq.num 
+3 n GLU 1
+3 n LEU 2
+3 n GLU 3
+3 n SER 4
+3 n LEU 5
+3 n HIS 6
+3 n GLU 7
+3 n GLN 8
+3 n ILE 9
+3 n ALA 10
+3 n ALA 11
+3 n LEU 12
+3 n ARG 13
+3 n THR 14
+3 n GLN 15
+3 n TRP 16
+3 n ASP 17
+3 n GLN 18
+3 n LEU 19
+3 n VAL 20
+3 n ASP 21
+3 n GLN 22
+3 n SER 23
+3 n GLY 24
+3 n ALA 25
+3 n GLU 26
+3 n VAL 27
+3 n GLU 28
+3 n ASN 29
+3 n THR 30
+3 n LEU 31
+3 n ARG 32
+3 n SER 33
+3 n ILE 34
+3 n GLN 35
+3 n ASP 36
+3 n GLN 37
+3 n MET 38
+3 n GLY 39
+3 n ASP 40
+3 n LEU 41
+3 n LEU 42
+3 n ALA 43
+3 n GLN 44
+3 n LEU 45
+3 n THR 46
+3 n GLU 47
+3 n ASP 48
+3 n GLU 49
+3 n ALA 50
+3 n MET 51
+3 n THR 52
+3 n TYR 53
+3 n TRP 54
+3 n GLU 55
+3 n ALA 56
+3 n MET 57
+3 n ASP 58
+3 n LYS 59
+3 n ALA 60
+3 n ALA 61
+#
+loop_
+_chem_comp.id 
+_chem_comp.name 
+_chem_comp.type 
+_chem_comp.formula 
+_chem_comp.mon_nstd_parent_comp_id 
+_chem_comp.pdbx_synonyms 
+_chem_comp.formula_weight 
+ALA ALA 'L-PEPTIDE LINKING' ? ? ? ?
+ARG ARG 'L-PEPTIDE LINKING' ? ? ? ?
+ASN ASN 'L-PEPTIDE LINKING' ? ? ? ?
+ASP ASP 'L-PEPTIDE LINKING' ? ? ? ?
+GLN GLN 'L-PEPTIDE LINKING' ? ? ? ?
+GLU GLU 'L-PEPTIDE LINKING' ? ? ? ?
+GLY GLY 'PEPTIDE LINKING'   ? ? ? ?
+HIS HIS 'L-PEPTIDE LINKING' ? ? ? ?
+ILE ILE 'L-PEPTIDE LINKING' ? ? ? ?
+LEU LEU 'L-PEPTIDE LINKING' ? ? ? ?
+LYS LYS 'L-PEPTIDE LINKING' ? ? ? ?
+MET MET 'L-PEPTIDE LINKING' ? ? ? ?
+SER SER 'L-PEPTIDE LINKING' ? ? ? ?
+THR THR 'L-PEPTIDE LINKING' ? ? ? ?
+TRP TRP 'L-PEPTIDE LINKING' ? ? ? ?
+TYR TYR 'L-PEPTIDE LINKING' ? ? ? ?
+VAL VAL 'L-PEPTIDE LINKING' ? ? ? ?
+#
+loop_
+_chem_comp_bond.comp_id 
+_chem_comp_bond.atom_id_1 
+_chem_comp_bond.atom_id_2 
+_chem_comp_bond.value_order 
+_chem_comp_bond.pdbx_aromatic_flag 
+ALA N   CA   SING N
+ALA N   H    SING N
+ALA N   H2   SING N
+ALA CA  C    SING N
+ALA CA  CB   SING N
+ALA CA  HA   SING N
+ALA C   O    DOUB N
+ALA C   OXT  SING N
+ALA CB  HB1  SING N
+ALA CB  HB2  SING N
+ALA CB  HB3  SING N
+ALA OXT HXT  SING N
+ARG N   CA   SING N
+ARG N   H    SING N
+ARG N   H2   SING N
+ARG CA  C    SING N
+ARG CA  CB   SING N
+ARG CA  HA   SING N
+ARG C   O    DOUB N
+ARG C   OXT  SING N
+ARG CB  CG   SING N
+ARG CB  HB2  SING N
+ARG CB  HB3  SING N
+ARG CG  CD   SING N
+ARG CG  HG2  SING N
+ARG CG  HG3  SING N
+ARG CD  NE   SING N
+ARG CD  HD2  SING N
+ARG CD  HD3  SING N
+ARG NE  CZ   SING N
+ARG NE  HE   SING N
+ARG CZ  NH1  SING N
+ARG CZ  NH2  DOUB N
+ARG NH1 HH11 SING N
+ARG NH1 HH12 SING N
+ARG NH2 HH21 SING N
+ARG NH2 HH22 SING N
+ARG OXT HXT  SING N
+ASN N   CA   SING N
+ASN N   H    SING N
+ASN N   H2   SING N
+ASN CA  C    SING N
+ASN CA  CB   SING N
+ASN CA  HA   SING N
+ASN C   O    DOUB N
+ASN C   OXT  SING N
+ASN CB  CG   SING N
+ASN CB  HB2  SING N
+ASN CB  HB3  SING N
+ASN CG  OD1  DOUB N
+ASN CG  ND2  SING N
+ASN ND2 HD21 SING N
+ASN ND2 HD22 SING N
+ASN OXT HXT  SING N
+ASP N   CA   SING N
+ASP N   H    SING N
+ASP N   H2   SING N
+ASP CA  C    SING N
+ASP CA  CB   SING N
+ASP CA  HA   SING N
+ASP C   O    DOUB N
+ASP C   OXT  SING N
+ASP CB  CG   SING N
+ASP CB  HB2  SING N
+ASP CB  HB3  SING N
+ASP CG  OD1  DOUB N
+ASP CG  OD2  SING N
+ASP OD2 HD2  SING N
+ASP OXT HXT  SING N
+GLN N   CA   SING N
+GLN N   H    SING N
+GLN N   H2   SING N
+GLN CA  C    SING N
+GLN CA  CB   SING N
+GLN CA  HA   SING N
+GLN C   O    DOUB N
+GLN C   OXT  SING N
+GLN CB  CG   SING N
+GLN CB  HB2  SING N
+GLN CB  HB3  SING N
+GLN CG  CD   SING N
+GLN CG  HG2  SING N
+GLN CG  HG3  SING N
+GLN CD  OE1  DOUB N
+GLN CD  NE2  SING N
+GLN NE2 HE21 SING N
+GLN NE2 HE22 SING N
+GLN OXT HXT  SING N
+GLU N   CA   SING N
+GLU N   H    SING N
+GLU N   H2   SING N
+GLU CA  C    SING N
+GLU CA  CB   SING N
+GLU CA  HA   SING N
+GLU C   O    DOUB N
+GLU C   OXT  SING N
+GLU CB  CG   SING N
+GLU CB  HB2  SING N
+GLU CB  HB3  SING N
+GLU CG  CD   SING N
+GLU CG  HG2  SING N
+GLU CG  HG3  SING N
+GLU CD  OE1  DOUB N
+GLU CD  OE2  SING N
+GLU OE2 HE2  SING N
+GLU OXT HXT  SING N
+GLY N   CA   SING N
+GLY N   H    SING N
+GLY N   H2   SING N
+GLY CA  C    SING N
+GLY CA  HA2  SING N
+GLY CA  HA3  SING N
+GLY C   O    DOUB N
+GLY C   OXT  SING N
+GLY OXT HXT  SING N
+HIS N   CA   SING N
+HIS N   H    SING N
+HIS N   H2   SING N
+HIS CA  C    SING N
+HIS CA  CB   SING N
+HIS CA  HA   SING N
+HIS C   O    DOUB N
+HIS C   OXT  SING N
+HIS CB  CG   SING N
+HIS CB  HB2  SING N
+HIS CB  HB3  SING N
+HIS CG  ND1  SING Y
+HIS CG  CD2  DOUB Y
+HIS ND1 CE1  DOUB Y
+HIS ND1 HD1  SING N
+HIS CD2 NE2  SING Y
+HIS CD2 HD2  SING N
+HIS CE1 NE2  SING Y
+HIS CE1 HE1  SING N
+HIS NE2 HE2  SING N
+HIS OXT HXT  SING N
+ILE N   CA   SING N
+ILE N   H    SING N
+ILE N   H2   SING N
+ILE CA  C    SING N
+ILE CA  CB   SING N
+ILE CA  HA   SING N
+ILE C   O    DOUB N
+ILE C   OXT  SING N
+ILE CB  CG1  SING N
+ILE CB  CG2  SING N
+ILE CB  HB   SING N
+ILE CG1 CD1  SING N
+ILE CG1 HG12 SING N
+ILE CG1 HG13 SING N
+ILE CG2 HG21 SING N
+ILE CG2 HG22 SING N
+ILE CG2 HG23 SING N
+ILE CD1 HD11 SING N
+ILE CD1 HD12 SING N
+ILE CD1 HD13 SING N
+ILE OXT HXT  SING N
+LEU N   CA   SING N
+LEU N   H    SING N
+LEU N   H2   SING N
+LEU CA  C    SING N
+LEU CA  CB   SING N
+LEU CA  HA   SING N
+LEU C   O    DOUB N
+LEU C   OXT  SING N
+LEU CB  CG   SING N
+LEU CB  HB2  SING N
+LEU CB  HB3  SING N
+LEU CG  CD1  SING N
+LEU CG  CD2  SING N
+LEU CG  HG   SING N
+LEU CD1 HD11 SING N
+LEU CD1 HD12 SING N
+LEU CD1 HD13 SING N
+LEU CD2 HD21 SING N
+LEU CD2 HD22 SING N
+LEU CD2 HD23 SING N
+LEU OXT HXT  SING N
+LYS N   CA   SING N
+LYS N   H    SING N
+LYS N   H2   SING N
+LYS CA  C    SING N
+LYS CA  CB   SING N
+LYS CA  HA   SING N
+LYS C   O    DOUB N
+LYS C   OXT  SING N
+LYS CB  CG   SING N
+LYS CB  HB2  SING N
+LYS CB  HB3  SING N
+LYS CG  CD   SING N
+LYS CG  HG2  SING N
+LYS CG  HG3  SING N
+LYS CD  CE   SING N
+LYS CD  HD2  SING N
+LYS CD  HD3  SING N
+LYS CE  NZ   SING N
+LYS CE  HE2  SING N
+LYS CE  HE3  SING N
+LYS NZ  HZ1  SING N
+LYS NZ  HZ2  SING N
+LYS NZ  HZ3  SING N
+LYS OXT HXT  SING N
+MET N   CA   SING N
+MET N   H    SING N
+MET N   H2   SING N
+MET CA  C    SING N
+MET CA  CB   SING N
+MET CA  HA   SING N
+MET C   O    DOUB N
+MET C   OXT  SING N
+MET CB  CG   SING N
+MET CB  HB2  SING N
+MET CB  HB3  SING N
+MET CG  SD   SING N
+MET CG  HG2  SING N
+MET CG  HG3  SING N
+MET SD  CE   SING N
+MET CE  HE1  SING N
+MET CE  HE2  SING N
+MET CE  HE3  SING N
+MET OXT HXT  SING N
+SER N   CA   SING N
+SER N   H    SING N
+SER N   H2   SING N
+SER CA  C    SING N
+SER CA  CB   SING N
+SER CA  HA   SING N
+SER C   O    DOUB N
+SER C   OXT  SING N
+SER CB  OG   SING N
+SER CB  HB2  SING N
+SER CB  HB3  SING N
+SER OG  HG   SING N
+SER OXT HXT  SING N
+THR N   CA   SING N
+THR N   H    SING N
+THR N   H2   SING N
+THR CA  C    SING N
+THR CA  CB   SING N
+THR CA  HA   SING N
+THR C   O    DOUB N
+THR C   OXT  SING N
+THR CB  OG1  SING N
+THR CB  CG2  SING N
+THR CB  HB   SING N
+THR OG1 HG1  SING N
+THR CG2 HG21 SING N
+THR CG2 HG22 SING N
+THR CG2 HG23 SING N
+THR OXT HXT  SING N
+TRP N   CA   SING N
+TRP N   H    SING N
+TRP N   H2   SING N
+TRP CA  C    SING N
+TRP CA  CB   SING N
+TRP CA  HA   SING N
+TRP C   O    DOUB N
+TRP C   OXT  SING N
+TRP CB  CG   SING N
+TRP CB  HB2  SING N
+TRP CB  HB3  SING N
+TRP CG  CD1  DOUB Y
+TRP CG  CD2  SING Y
+TRP CD1 NE1  SING Y
+TRP CD1 HD1  SING N
+TRP CD2 CE2  DOUB Y
+TRP CD2 CE3  SING Y
+TRP NE1 CE2  SING Y
+TRP NE1 HE1  SING N
+TRP CE2 CZ2  SING Y
+TRP CE3 CZ3  DOUB Y
+TRP CE3 HE3  SING N
+TRP CZ2 CH2  DOUB Y
+TRP CZ2 HZ2  SING N
+TRP CZ3 CH2  SING Y
+TRP CZ3 HZ3  SING N
+TRP CH2 HH2  SING N
+TRP OXT HXT  SING N
+TYR N   CA   SING N
+TYR N   H    SING N
+TYR N   H2   SING N
+TYR CA  C    SING N
+TYR CA  CB   SING N
+TYR CA  HA   SING N
+TYR C   O    DOUB N
+TYR C   OXT  SING N
+TYR CB  CG   SING N
+TYR CB  HB2  SING N
+TYR CB  HB3  SING N
+TYR CG  CD1  DOUB Y
+TYR CG  CD2  SING Y
+TYR CD1 CE1  SING Y
+TYR CD1 HD1  SING N
+TYR CD2 CE2  DOUB Y
+TYR CD2 HD2  SING N
+TYR CE1 CZ   DOUB Y
+TYR CE1 HE1  SING N
+TYR CE2 CZ   SING Y
+TYR CE2 HE2  SING N
+TYR CZ  OH   SING N
+TYR OH  HH   SING N
+TYR OXT HXT  SING N
+VAL N   CA   SING N
+VAL N   H    SING N
+VAL N   H2   SING N
+VAL CA  C    SING N
+VAL CA  CB   SING N
+VAL CA  HA   SING N
+VAL C   O    DOUB N
+VAL C   OXT  SING N
+VAL CB  CG1  SING N
+VAL CB  CG2  SING N
+VAL CB  HB   SING N
+VAL CG1 HG11 SING N
+VAL CG1 HG12 SING N
+VAL CG1 HG13 SING N
+VAL CG2 HG21 SING N
+VAL CG2 HG22 SING N
+VAL CG2 HG23 SING N
+VAL OXT HXT  SING N
+#
+loop_
+_atom_site.group_PDB 
+_atom_site.type_symbol 
+_atom_site.label_atom_id 
+_atom_site.label_alt_id 
+_atom_site.label_comp_id 
+_atom_site.label_asym_id 
+_atom_site.label_entity_id 
+_atom_site.label_seq_id 
+_atom_site.pdbx_PDB_ins_code 
+_atom_site.auth_seq_id 
+_atom_site.auth_comp_id 
+_atom_site.auth_asym_id 
+_atom_site.auth_atom_id 
+_atom_site.id 
+_atom_site.B_iso_or_equiv 
+_atom_site.occupancy 
+_atom_site.pdbx_formal_charge 
+_atom_site.annotation_expsegmin_1_residue 
+_atom_site.annotation_expsegmax_1_residue 
+_atom_site.atomize 
+_atom_site.condition_sequence_1_residue 
+_atom_site.annotation_src-coordinate-conditioned-region_1_atom 
+_atom_site.annotation_src-component_1_atom 
+_atom_site.annotation_src-index-group_1_atom 
+_atom_site.is_unindexed_insertion 
+_atom_site.condition_hotspot_1_atom 
+_atom_site.condition_CoordinateGroup_1_atom 
+_atom_site.condition_sequence-probability-ALA_1_residue 
+_atom_site.condition_sequence-probability-ARG_1_residue 
+_atom_site.condition_sequence-probability-ASN_1_residue 
+_atom_site.condition_sequence-probability-ASP_1_residue 
+_atom_site.condition_sequence-probability-CYS_1_residue 
+_atom_site.condition_sequence-probability-GLN_1_residue 
+_atom_site.condition_sequence-probability-GLU_1_residue 
+_atom_site.condition_sequence-probability-GLY_1_residue 
+_atom_site.condition_sequence-probability-HIS_1_residue 
+_atom_site.condition_sequence-probability-ILE_1_residue 
+_atom_site.condition_sequence-probability-LEU_1_residue 
+_atom_site.condition_sequence-probability-LYS_1_residue 
+_atom_site.condition_sequence-probability-MET_1_residue 
+_atom_site.condition_sequence-probability-PHE_1_residue 
+_atom_site.condition_sequence-probability-PRO_1_residue 
+_atom_site.condition_sequence-probability-SER_1_residue 
+_atom_site.condition_sequence-probability-THR_1_residue 
+_atom_site.condition_sequence-probability-TRP_1_residue 
+_atom_site.condition_sequence-probability-TYR_1_residue 
+_atom_site.condition_sequence-probability-VAL_1_residue 
+_atom_site.condition_sequence-probability-A_1_residue 
+_atom_site.condition_sequence-probability-C_1_residue 
+_atom_site.condition_sequence-probability-G_1_residue 
+_atom_site.condition_sequence-probability-U_1_residue 
+_atom_site.condition_sequence-probability-DA_1_residue 
+_atom_site.condition_sequence-probability-DC_1_residue 
+_atom_site.condition_sequence-probability-DG_1_residue 
+_atom_site.condition_sequence-probability-DT_1_residue 
+_atom_site.atom_array_index 
+_atom_site.Cartn_x 
+_atom_site.Cartn_y 
+_atom_site.Cartn_z 
+_atom_site.pdbx_PDB_model_num 
+ATOM N N   . GLU D 3 1  . 1  GLU D N   3142 56.91 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 0   -19.847 -1.339  1.487   1
+ATOM C CA  . GLU D 3 1  . 1  GLU D CA  3143 54.97 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 1   -18.709 -2.095  2.06    1
+ATOM C C   . GLU D 3 1  . 1  GLU D C   3144 57.62 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 2   -17.386 -1.734  1.389   1
+ATOM O O   . GLU D 3 1  . 1  GLU D O   3145 54.13 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 3   -16.321 -2.002  1.932   1
+ATOM C CB  . GLU D 3 1  . 1  GLU D CB  3146 54.86 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 4   -18.955 -3.601  1.948   1
+ATOM C CG  . GLU D 3 1  . 1  GLU D CG  3147 50.56 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 5   -20.116 -4.054  2.825   1
+ATOM C CD  . GLU D 3 1  . 1  GLU D CD  3148 46.5  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 6   -20.374 -5.545  2.709   1
+ATOM O OE1 . GLU D 3 1  . 1  GLU D OE1 3149 44.36 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 7   -19.745 -6.19   1.851   1
+ATOM O OE2 . GLU D 3 1  . 1  GLU D OE2 3150 44.56 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 8   -21.205 -6.056  3.474   1
+ATOM N N   . LEU D 3 2  . 2  LEU D N   3151 62.66 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 9   -17.473 -1.113  0.201   1
+ATOM C CA  . LEU D 3 2  . 2  LEU D CA  3152 60.55 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 10  -16.269 -0.676  -0.491  1
+ATOM C C   . LEU D 3 2  . 2  LEU D C   3153 63.38 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 11  -15.535 0.372   0.335   1
+ATOM O O   . LEU D 3 2  . 2  LEU D O   3154 59.74 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 12  -14.306 0.439   0.321   1
+ATOM C CB  . LEU D 3 2  . 2  LEU D CB  3155 58.57 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 13  -16.607 -0.094  -1.867  1
+ATOM C CG  . LEU D 3 2  . 2  LEU D CG  3156 54.44 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 14  -17.064 -1.096  -2.921  1
+ATOM C CD1 . LEU D 3 2  . 2  LEU D CD1 3157 50.39 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 15  -15.943 -2.073  -3.235  1
+ATOM C CD2 . LEU D 3 2  . 2  LEU D CD2 3158 50.08 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 16  -17.502 -0.363  -4.185  1
+ATOM N N   . GLU D 3 3  . 3  GLU D N   3159 67.91 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 17  -16.309 1.188   1.05    1
+ATOM C CA  . GLU D 3 3  . 3  GLU D CA  3160 66.24 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 18  -15.719 2.221   1.887   1
+ATOM C C   . GLU D 3 3  . 3  GLU D C   3161 68.77 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 19  -14.81  1.608   2.944   1
+ATOM O O   . GLU D 3 3  . 3  GLU D O   3162 65.62 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 20  -13.779 2.179   3.296   1
+ATOM C CB  . GLU D 3 3  . 3  GLU D CB  3163 64.37 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 21  -16.811 3.054   2.561   1
+ATOM C CG  . GLU D 3 3  . 3  GLU D CG  3164 57.3  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 22  -17.588 3.921   1.592   1
+ATOM C CD  . GLU D 3 3  . 3  GLU D CD  3165 53.14 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 23  -16.702 4.947   0.905   1
+ATOM O OE1 . GLU D 3 3  . 3  GLU D OE1 3166 49.11 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 24  -15.791 5.484   1.558   1
+ATOM O OE2 . GLU D 3 3  . 3  GLU D OE2 3167 48.07 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 25  -16.924 5.224   -0.286  1
+ATOM N N   . SER D 3 4  . 4  SER D N   3168 72.95 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 26  -15.2   0.442   3.45    1
+ATOM C CA  . SER D 3 4  . 4  SER D CA  3169 71.75 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 27  -14.401 -0.247  4.457   1
+ATOM C C   . SER D 3 4  . 4  SER D C   3170 74.54 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 28  -13.035 -0.631  3.902   1
+ATOM O O   . SER D 3 4  . 4  SER D O   3171 71.6  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 29  -12.011 -0.466  4.566   1
+ATOM C CB  . SER D 3 4  . 4  SER D CB  3172 68.25 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 30  -15.129 -1.495  4.948   1
+ATOM O OG  . SER D 3 4  . 4  SER D OG  3173 58.64 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 31  -14.369 -2.157  5.944   1
+ATOM N N   . LEU D 3 5  . 5  LEU D N   3174 75.04 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 32  -13.02  -1.144  2.675   1
+ATOM C CA  . LEU D 3 5  . 5  LEU D CA  3175 73.8  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 33  -11.771 -1.521  2.031   1
+ATOM C C   . LEU D 3 5  . 5  LEU D C   3176 75.46 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 34  -10.904 -0.295  1.803   1
+ATOM O O   . LEU D 3 5  . 5  LEU D O   3177 73.52 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 35  -9.695  -0.324  2.043   1
+ATOM C CB  . LEU D 3 5  . 5  LEU D CB  3178 72.23 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 36  -12.034 -2.222  0.694   1
+ATOM C CG  . LEU D 3 5  . 5  LEU D CG  3179 67.65 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 37  -12.658 -3.613  0.774   1
+ATOM C CD1 . LEU D 3 5  . 5  LEU D CD1 3180 62.59 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 38  -11.723 -4.563  1.506   1
+ATOM C CD2 . LEU D 3 5  . 5  LEU D CD2 3181 62.72 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 39  -12.947 -4.136  -0.626  1
+ATOM N N   . HIS D 3 6  . 6  HIS D N   3182 75.59 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 40  -11.53  0.785   1.34    1
+ATOM C CA  . HIS D 3 6  . 6  HIS D CA  3183 73.66 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 41  -10.8   2.021   1.095   1
+ATOM C C   . HIS D 3 6  . 6  HIS D C   3184 75.35 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 42  -10.202 2.581   2.378   1
+ATOM O O   . HIS D 3 6  . 6  HIS D O   3185 73.94 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 43  -9.092  3.114   2.364   1
+ATOM C CB  . HIS D 3 6  . 6  HIS D CB  3186 72.46 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 44  -11.705 3.062   0.436   1
+ATOM C CG  . HIS D 3 6  . 6  HIS D CG  3187 69.34 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 45  -11.995 2.775   -1.005  1
+ATOM N ND1 . HIS D 3 6  . 6  HIS D ND1 3188 63.24 1.0 +1 -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 46  -11.04  2.844   -1.983  1
+ATOM C CD2 . HIS D 3 6  . 6  HIS D CD2 3189 61.31 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 47  -13.141 2.41    -1.631  1
+ATOM C CE1 . HIS D 3 6  . 6  HIS D CE1 3190 61.23 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 48  -11.579 2.541   -3.148  1
+ATOM N NE2 . HIS D 3 6  . 6  HIS D NE2 3191 61.19 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 49  -12.862 2.271   -2.963  1
+ATOM N N   . GLU D 3 7  . 7  GLU D N   3192 80.3  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 50  -10.931 2.458   3.482   1
+ATOM C CA  . GLU D 3 7  . 7  GLU D CA  3193 78.57 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 51  -10.435 2.942   4.764   1
+ATOM C C   . GLU D 3 7  . 7  GLU D C   3194 80.06 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 52  -9.214  2.146   5.2     1
+ATOM O O   . GLU D 3 7  . 7  GLU D O   3195 78.9  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 53  -8.24   2.709   5.7     1
+ATOM C CB  . GLU D 3 7  . 7  GLU D CB  3196 77.46 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 54  -11.523 2.849   5.836   1
+ATOM C CG  . GLU D 3 7  . 7  GLU D CG  3197 69.89 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 55  -12.66  3.831   5.62    1
+ATOM C CD  . GLU D 3 7  . 7  GLU D CD  3198 65.9  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 56  -13.74  3.712   6.679   1
+ATOM O OE1 . GLU D 3 7  . 7  GLU D OE1 3199 60.31 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 57  -13.874 2.634   7.281   1
+ATOM O OE2 . GLU D 3 7  . 7  GLU D OE2 3200 58.03 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 58  -14.461 4.704   6.902   1
+ATOM N N   . GLN D 3 8  . 8  GLN D N   3201 79.84 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 59  -9.263  0.83    5.012   1
+ATOM C CA  . GLN D 3 8  . 8  GLN D CA  3202 78.15 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 60  -8.144  -0.032  5.37    1
+ATOM C C   . GLN D 3 8  . 8  GLN D C   3203 79.53 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 61  -6.931  0.282   4.508   1
+ATOM O O   . GLN D 3 8  . 8  GLN D O   3204 78.58 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 62  -5.806  0.367   5.004   1
+ATOM C CB  . GLN D 3 8  . 8  GLN D CB  3205 76.95 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 63  -8.528  -1.502  5.206   1
+ATOM C CG  . GLN D 3 8  . 8  GLN D CG  3206 71.3  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 64  -9.573  -1.968  6.203   1
+ATOM C CD  . GLN D 3 8  . 8  GLN D CD  3207 68.31 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 65  -10.028 -3.391  5.944   1
+ATOM O OE1 . GLN D 3 8  . 8  GLN D OE1 3208 62.68 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 66  -9.296  -4.203  5.394   1
+ATOM N NE2 . GLN D 3 8  . 8  GLN D NE2 3209 60.24 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 67  -11.248 -3.706  6.34    1
+ATOM N N   . ILE D 3 9  . 9  ILE D N   3210 77.52 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 68  -7.158  0.453   3.211   1
+ATOM C CA  . ILE D 3 9  . 9  ILE D CA  3211 76.59 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 69  -6.082  0.779   2.284   1
+ATOM C C   . ILE D 3 9  . 9  ILE D C   3212 77.8  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 70  -5.499  2.151   2.605   1
+ATOM O O   . ILE D 3 9  . 9  ILE D O   3213 77.86 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 71  -4.283  2.341   2.576   1
+ATOM C CB  . ILE D 3 9  . 9  ILE D CB  3214 76.51 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 72  -6.582  0.737   0.827   1
+ATOM C CG1 . ILE D 3 9  . 9  ILE D CG1 3215 71.8  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 73  -6.964  -0.694  0.459   1
+ATOM C CG2 . ILE D 3 9  . 9  ILE D CG2 3216 70.65 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 74  -5.519  1.271   -0.127  1
+ATOM C CD1 . ILE D 3 9  . 9  ILE D CD1 3217 67.4  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 75  -7.717  -0.808  -0.851  1
+ATOM N N   . ALA D 3 10 . 10 ALA D N   3218 79.96 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 76  -6.37   3.106   2.919   1
+ATOM C CA  . ALA D 3 10 . 10 ALA D CA  3219 78.57 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 77  -5.927  4.454   3.249   1
+ATOM C C   . ALA D 3 10 . 10 ALA D C   3220 80.2  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 78  -5.032  4.446   4.479   1
+ATOM O O   . ALA D 3 10 . 10 ALA D O   3221 79.59 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 79  -4.042  5.175   4.545   1
+ATOM C CB  . ALA D 3 10 . 10 ALA D CB  3222 77.46 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 80  -7.127  5.36    3.479   1
+ATOM N N   . ALA D 3 11 . 11 ALA D N   3223 82.37 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 81  -5.38   3.618   5.455   1
+ATOM C CA  . ALA D 3 11 . 11 ALA D CA  3224 81.27 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 82  -4.584  3.514   6.672   1
+ATOM C C   . ALA D 3 11 . 11 ALA D C   3225 82.51 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 83  -3.197  2.965   6.362   1
+ATOM O O   . ALA D 3 11 . 11 ALA D O   3226 81.8  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 84  -2.192  3.459   6.875   1
+ATOM C CB  . ALA D 3 11 . 11 ALA D CB  3227 80.54 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 85  -5.287  2.625   7.686   1
+ATOM N N   . LEU D 3 12 . 12 LEU D N   3228 79.27 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 86  -3.137  1.942   5.513   1
+ATOM C CA  . LEU D 3 12 . 12 LEU D CA  3229 78.57 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 87  -1.865  1.351   5.12    1
+ATOM C C   . LEU D 3 12 . 12 LEU D C   3230 79.09 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 88  -1.042  2.344   4.314   1
+ATOM O O   . LEU D 3 12 . 12 LEU D O   3231 78.0  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 89  0.174   2.439   4.482   1
+ATOM C CB  . LEU D 3 12 . 12 LEU D CB  3232 78.91 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 90  -2.09   0.077   4.301   1
+ATOM C CG  . LEU D 3 12 . 12 LEU D CG  3233 75.85 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 91  -2.693  -1.099  5.066   1
+ATOM C CD1 . LEU D 3 12 . 12 LEU D CD1 3234 70.04 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 92  -1.75   -1.547  6.171   1
+ATOM C CD2 . LEU D 3 12 . 12 LEU D CD2 3235 71.26 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 93  -2.977  -2.248  4.112   1
+ATOM N N   . ARG D 3 13 . 13 ARG D N   3236 76.93 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 94  -1.711  3.088   3.445   1
+ATOM C CA  . ARG D 3 13 . 13 ARG D CA  3237 75.47 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 95  -1.04   4.087   2.629   1
+ATOM C C   . ARG D 3 13 . 13 ARG D C   3238 77.33 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 96  -0.441  5.178   3.505   1
+ATOM O O   . ARG D 3 13 . 13 ARG D O   3239 76.28 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 97  0.661   5.656   3.247   1
+ATOM C CB  . ARG D 3 13 . 13 ARG D CB  3240 73.51 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 98  -2.017  4.693   1.624   1
+ATOM C CG  . ARG D 3 13 . 13 ARG D CG  3241 65.44 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 99  -1.384  5.722   0.695   1
+ATOM C CD  . ARG D 3 13 . 13 ARG D CD  3242 64.06 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 100 -2.399  6.271   -0.296  1
+ATOM N NE  . ARG D 3 13 . 13 ARG D NE  3243 59.59 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 101 -1.815  7.318   -1.137  1
+ATOM C CZ  . ARG D 3 13 . 13 ARG D CZ  3244 54.09 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 102 -2.491  7.987   -2.066  1
+ATOM N NH1 . ARG D 3 13 . 13 ARG D NH1 3245 50.5  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 103 -3.766  7.721   -2.292  1
+ATOM N NH2 . ARG D 3 13 . 13 ARG D NH2 3246 48.47 1.0 +1 -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 104 -1.888  8.926   -2.779  1
+ATOM N N   . THR D 3 14 . 14 THR D N   3247 81.97 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 105 -1.176  5.57    4.544   1
+ATOM C CA  . THR D 3 14 . 14 THR D CA  3248 80.61 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 106 -0.69   6.588   5.471   1
+ATOM C C   . THR D 3 14 . 14 THR D C   3249 82.0  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 107 0.563   6.103   6.184   1
+ATOM O O   . THR D 3 14 . 14 THR D O   3250 81.26 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 108 1.529   6.848   6.337   1
+ATOM C CB  . THR D 3 14 . 14 THR D CB  3251 79.54 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 109 -1.762  6.952   6.508   1
+ATOM O OG1 . THR D 3 14 . 14 THR D OG1 3252 71.04 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 110 -2.903  7.487   5.844   1
+ATOM C CG2 . THR D 3 14 . 14 THR D CG2 3253 71.05 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 111 -1.234  7.983   7.499   1
+ATOM N N   . GLN D 3 15 . 15 GLN D N   3254 79.78 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 112 0.54    4.84    6.62    1
+ATOM C CA  . GLN D 3 15 . 15 GLN D CA  3255 78.48 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 113 1.693   4.258   7.291   1
+ATOM C C   . GLN D 3 15 . 15 GLN D C   3256 79.71 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 114 2.884   4.204   6.346   1
+ATOM O O   . GLN D 3 15 . 15 GLN D O   3257 78.74 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 115 4.007   4.512   6.733   1
+ATOM C CB  . GLN D 3 15 . 15 GLN D CB  3258 77.28 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 116 1.363   2.856   7.8     1
+ATOM C CG  . GLN D 3 15 . 15 GLN D CG  3259 71.15 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 117 0.403   2.859   8.971   1
+ATOM C CD  . GLN D 3 15 . 15 GLN D CD  3260 68.61 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 118 1.005   3.534   10.19   1
+ATOM O OE1 . GLN D 3 15 . 15 GLN D OE1 3261 63.58 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 119 2.063   3.15    10.669  1
+ATOM N NE2 . GLN D 3 15 . 15 GLN D NE2 3262 61.13 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 120 0.337   4.552   10.707  1
+ATOM N N   . TRP D 3 16 . 16 TRP D N   3263 76.54 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 121 2.631   3.808   5.103   1
+ATOM C CA  . TRP D 3 16 . 16 TRP D CA  3264 75.94 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 122 3.684   3.742   4.095   1
+ATOM C C   . TRP D 3 16 . 16 TRP D C   3265 76.97 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 123 4.329   5.11    3.902   1
+ATOM O O   . TRP D 3 16 . 16 TRP D O   3266 75.56 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 124 5.552   5.23    3.895   1
+ATOM C CB  . TRP D 3 16 . 16 TRP D CB  3267 74.9  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 125 3.115   3.247   2.762   1
+ATOM C CG  . TRP D 3 16 . 16 TRP D CG  3268 71.95 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 126 4.098   3.287   1.633   1
+ATOM C CD1 . TRP D 3 16 . 16 TRP D CD1 3269 67.2  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 127 4.422   4.367   0.862   1
+ATOM C CD2 . TRP D 3 16 . 16 TRP D CD2 3270 70.04 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 128 4.894   2.197   1.141   1
+ATOM N NE1 . TRP D 3 16 . 16 TRP D NE1 3271 64.38 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 129 5.369   4.015   -0.074  1
+ATOM C CE2 . TRP D 3 16 . 16 TRP D CE2 3272 68.0  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 130 5.679   2.689   0.073   1
+ATOM C CE3 . TRP D 3 16 . 16 TRP D CE3 3273 62.73 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 131 5.017   0.846   1.494   1
+ATOM C CZ2 . TRP D 3 16 . 16 TRP D CZ2 3274 64.12 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 132 6.575   1.882   -0.632  1
+ATOM C CZ3 . TRP D 3 16 . 16 TRP D CZ3 3275 63.15 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 133 5.906   0.048   0.793   1
+ATOM C CH2 . TRP D 3 16 . 16 TRP D CH2 3276 64.47 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 134 6.671   0.562   -0.259  1
+ATOM N N   . ASP D 3 17 . 17 ASP D N   3277 78.15 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 135 3.495   6.136   3.756   1
+ATOM C CA  . ASP D 3 17 . 17 ASP D CA  3278 76.32 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 136 3.985   7.488   3.532   1
+ATOM C C   . ASP D 3 17 . 17 ASP D C   3279 78.06 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 137 4.855   7.973   4.686   1
+ATOM O O   . ASP D 3 17 . 17 ASP D O   3280 76.92 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 138 5.844   8.675   4.479   1
+ATOM C CB  . ASP D 3 17 . 17 ASP D CB  3281 74.72 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 139 2.81    8.442   3.33    1
+ATOM C CG  . ASP D 3 17 . 17 ASP D CG  3282 69.81 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 140 3.258   9.84    2.959   1
+ATOM O OD1 . ASP D 3 17 . 17 ASP D OD1 3283 63.7  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 141 3.871   10.004  1.889   1
+ATOM O OD2 . ASP D 3 17 . 17 ASP D OD2 3284 64.07 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 142 2.989   10.774  3.732   1
+ATOM N N   . GLN D 3 18 . 18 GLN D N   3285 79.12 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 143 4.478   7.604   5.899   1
+ATOM C CA  . GLN D 3 18 . 18 GLN D CA  3286 77.65 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 144 5.228   8.023   7.074   1
+ATOM C C   . GLN D 3 18 . 18 GLN D C   3287 78.92 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 145 6.508   7.219   7.281   1
+ATOM O O   . GLN D 3 18 . 18 GLN D O   3288 77.09 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 146 7.478   7.73    7.838   1
+ATOM C CB  . GLN D 3 18 . 18 GLN D CB  3289 76.52 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 147 4.355   7.917   8.326   1
+ATOM C CG  . GLN D 3 18 . 18 GLN D CG  3290 70.27 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 148 3.198   8.903   8.343   1
+ATOM C CD  . GLN D 3 18 . 18 GLN D CD  3291 66.61 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 149 2.372   8.8     9.608   1
+ATOM O OE1 . GLN D 3 18 . 18 GLN D OE1 3292 61.27 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 150 2.9     8.881   10.712  1
+ATOM N NE2 . GLN D 3 18 . 18 GLN D NE2 3293 58.91 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 151 1.069   8.622   9.467   1
+ATOM N N   . LEU D 3 19 . 19 LEU D N   3294 77.85 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 152 6.504   5.969   6.85    1
+ATOM C CA  . LEU D 3 19 . 19 LEU D CA  3295 76.7  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 153 7.651   5.088   7.046   1
+ATOM C C   . LEU D 3 19 . 19 LEU D C   3296 77.31 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 154 8.645   5.061   5.895   1
+ATOM O O   . LEU D 3 19 . 19 LEU D O   3297 75.31 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 155 9.807   4.713   6.099   1
+ATOM C CB  . LEU D 3 19 . 19 LEU D CB  3298 76.62 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 156 7.171   3.659   7.325   1
+ATOM C CG  . LEU D 3 19 . 19 LEU D CG  3299 73.04 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 157 6.356   3.476   8.604   1
+ATOM C CD1 . LEU D 3 19 . 19 LEU D CD1 3300 66.99 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 158 7.229   3.739   9.82    1
+ATOM C CD2 . LEU D 3 19 . 19 LEU D CD2 3301 68.13 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 159 5.778   2.07    8.659   1
+ATOM N N   . VAL D 3 20 . 20 VAL D N   3302 73.75 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 160 8.2     5.41    4.699   1
+ATOM C CA  . VAL D 3 20 . 20 VAL D CA  3303 72.47 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 161 9.067   5.335   3.522   1
+ATOM C C   . VAL D 3 20 . 20 VAL D C   3304 73.64 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 162 10.33   6.187   3.647   1
+ATOM O O   . VAL D 3 20 . 20 VAL D O   3305 70.8  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 163 11.364  5.854   3.069   1
+ATOM C CB  . VAL D 3 20 . 20 VAL D CB  3306 71.21 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 164 8.288   5.707   2.246   1
+ATOM C CG1 . VAL D 3 20 . 20 VAL D CG1 3307 64.08 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 165 7.971   7.19    2.208   1
+ATOM C CG2 . VAL D 3 20 . 20 VAL D CG2 3308 65.3  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 166 9.073   5.286   1.005   1
+ATOM N N   . ASP D 3 21 . 21 ASP D N   3309 74.43 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 167 10.248  7.275   4.405   1
+ATOM C CA  . ASP D 3 21 . 21 ASP D CA  3310 72.65 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 168 11.404  8.148   4.585   1
+ATOM C C   . ASP D 3 21 . 21 ASP D C   3311 74.51 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 169 12.278  7.711   5.758   1
+ATOM O O   . ASP D 3 21 . 21 ASP D O   3312 71.93 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 170 13.325  8.305   6.012   1
+ATOM C CB  . ASP D 3 21 . 21 ASP D CB  3313 70.78 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 171 10.952  9.596   4.797   1
+ATOM C CG  . ASP D 3 21 . 21 ASP D CG  3314 65.82 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 172 10.327  10.203  3.556   1
+ATOM O OD1 . ASP D 3 21 . 21 ASP D OD1 3315 59.05 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 173 10.761  9.853   2.444   1
+ATOM O OD2 . ASP D 3 21 . 21 ASP D OD2 3316 60.08 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 174 9.412   11.032  3.696   1
+ATOM N N   . GLN D 3 22 . 22 GLN D N   3317 75.81 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 175 11.836  6.679   6.468   1
+ATOM C CA  . GLN D 3 22 . 22 GLN D CA  3318 74.08 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 176 12.583  6.159   7.604   1
+ATOM C C   . GLN D 3 22 . 22 GLN D C   3319 74.98 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 177 13.58   5.107   7.148   1
+ATOM O O   . GLN D 3 22 . 22 GLN D O   3320 72.61 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 178 13.529  4.627   6.018   1
+ATOM C CB  . GLN D 3 22 . 22 GLN D CB  3321 73.52 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 179 11.633  5.551   8.637   1
+ATOM C CG  . GLN D 3 22 . 22 GLN D CG  3322 69.57 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 180 10.634  6.535   9.207   1
+ATOM C CD  . GLN D 3 22 . 22 GLN D CD  3323 67.11 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 181 11.303  7.632   10.015  1
+ATOM O OE1 . GLN D 3 22 . 22 GLN D OE1 3324 61.81 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 182 12.242  7.385   10.761  1
+ATOM N NE2 . GLN D 3 22 . 22 GLN D NE2 3325 60.4  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 183 10.819  8.853   9.88    1
+ATOM N N   . SER D 3 23 . 23 SER D N   3326 75.97 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 184 14.485  4.732   8.04    1
+ATOM C CA  . SER D 3 23 . 23 SER D CA  3327 74.54 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 185 15.474  3.712   7.732   1
+ATOM C C   . SER D 3 23 . 23 SER D C   3328 76.67 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 186 15.639  2.783   8.928   1
+ATOM O O   . SER D 3 23 . 23 SER D O   3329 73.97 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 187 15.522  3.204   10.076  1
+ATOM C CB  . SER D 3 23 . 23 SER D CB  3330 72.18 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 188 16.814  4.349   7.366   1
+ATOM O OG  . SER D 3 23 . 23 SER D OG  3331 62.97 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 189 17.336  5.081   8.45    1
+ATOM N N   . GLY D 3 24 . 24 GLY D N   3332 77.32 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 190 15.9    1.514   8.64    1
+ATOM C CA  . GLY D 3 24 . 24 GLY D CA  3333 76.56 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 191 16.052  0.54    9.699   1
+ATOM C C   . GLY D 3 24 . 24 GLY D C   3334 79.04 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 192 15.414  -0.784  9.32    1
+ATOM O O   . GLY D 3 24 . 24 GLY D O   3335 76.2  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 193 14.535  -0.835  8.464   1
+ATOM N N   . ALA D 3 25 . 25 ALA D N   3336 79.44 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 194 15.866  -1.849  9.984   1
+ATOM C CA  . ALA D 3 25 . 25 ALA D CA  3337 78.74 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 195 15.347  -3.18   9.7     1
+ATOM C C   . ALA D 3 25 . 25 ALA D C   3338 79.76 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 196 13.86   -3.302  10.013  1
+ATOM O O   . ALA D 3 25 . 25 ALA D O   3339 76.81 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 197 13.102  -3.916  9.261   1
+ATOM C CB  . ALA D 3 25 . 25 ALA D CB  3340 78.55 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 198 16.134  -4.217  10.487  1
+ATOM N N   . GLU D 3 26 . 26 GLU D N   3341 79.5  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 199 13.442  -2.715  11.135  1
+ATOM C CA  . GLU D 3 26 . 26 GLU D CA  3342 78.23 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 200 12.043  -2.785  11.53   1
+ATOM C C   . GLU D 3 26 . 26 GLU D C   3343 79.93 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 201 11.152  -2.071  10.527  1
+ATOM O O   . GLU D 3 26 . 26 GLU D O   3344 78.23 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 202 10.077  -2.558  10.177  1
+ATOM C CB  . GLU D 3 26 . 26 GLU D CB  3345 77.15 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 203 11.839  -2.187  12.924  1
+ATOM C CG  . GLU D 3 26 . 26 GLU D CG  3346 67.3  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 204 12.525  -2.982  14.023  1
+ATOM C CD  . GLU D 3 26 . 26 GLU D CD  3347 62.75 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 205 12.23   -2.432  15.407  1
+ATOM O OE1 . GLU D 3 26 . 26 GLU D OE1 3348 57.52 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 206 11.897  -1.24   15.525  1
+ATOM O OE2 . GLU D 3 26 . 26 GLU D OE2 3349 55.41 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 207 12.332  -3.198  16.382  1
+ATOM N N   . VAL D 3 27 . 27 VAL D N   3350 79.83 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 208 11.601  -0.915  10.065  1
+ATOM C CA  . VAL D 3 27 . 27 VAL D CA  3351 78.69 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 209 10.849  -0.151  9.08    1
+ATOM C C   . VAL D 3 27 . 27 VAL D C   3352 80.14 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 210 10.746  -0.932  7.779   1
+ATOM O O   . VAL D 3 27 . 27 VAL D O   3353 79.08 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 211 9.683   -0.986  7.16    1
+ATOM C CB  . VAL D 3 27 . 27 VAL D CB  3354 77.66 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 212 11.5    1.222   8.824   1
+ATOM C CG1 . VAL D 3 27 . 27 VAL D CG1 3355 68.73 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 213 11.431  2.079   10.076  1
+ATOM C CG2 . VAL D 3 27 . 27 VAL D CG2 3356 69.83 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 214 10.823  1.93    7.654   1
+ATOM N N   . GLU D 3 28 . 28 GLU D N   3357 80.57 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 215 11.852  -1.541  7.375   1
+ATOM C CA  . GLU D 3 28 . 28 GLU D CA  3358 78.71 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 216 11.879  -2.322  6.146   1
+ATOM C C   . GLU D 3 28 . 28 GLU D C   3359 80.27 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 217 10.865  -3.457  6.207   1
+ATOM O O   . GLU D 3 28 . 28 GLU D O   3360 79.25 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 218 10.103  -3.674  5.268   1
+ATOM C CB  . GLU D 3 28 . 28 GLU D CB  3361 77.81 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 219 13.28   -2.888  5.911   1
+ATOM C CG  . GLU D 3 28 . 28 GLU D CG  3362 69.52 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 220 13.428  -3.623  4.593   1
+ATOM C CD  . GLU D 3 28 . 28 GLU D CD  3363 65.6  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 221 14.827  -4.179  4.392   1
+ATOM O OE1 . GLU D 3 28 . 28 GLU D OE1 3364 59.67 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 222 15.793  -3.567  4.878   1
+ATOM O OE2 . GLU D 3 28 . 28 GLU D OE2 3365 57.57 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 223 14.958  -5.227  3.742   1
+ATOM N N   . ASN D 3 29 . 29 ASN D N   3366 82.33 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 224 10.849  -4.177  7.328   1
+ATOM C CA  . ASN D 3 29 . 29 ASN D CA  3367 81.0  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 225 9.916   -5.282  7.503   1
+ATOM C C   . ASN D 3 29 . 29 ASN D C   3368 82.26 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 226 8.473   -4.797  7.528   1
+ATOM O O   . ASN D 3 29 . 29 ASN D O   3369 80.55 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 227 7.581   -5.459  6.998   1
+ATOM C CB  . ASN D 3 29 . 29 ASN D CB  3370 79.84 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 228 10.226  -6.05   8.789   1
+ATOM C CG  . ASN D 3 29 . 29 ASN D CG  3371 75.05 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 229 11.471  -6.902  8.672   1
+ATOM O OD1 . ASN D 3 29 . 29 ASN D OD1 3372 67.84 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 230 11.719  -7.52   7.644   1
+ATOM N ND2 . ASN D 3 29 . 29 ASN D ND2 3373 67.64 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 231 12.263  -6.95   9.732   1
+ATOM N N   . THR D 3 30 . 30 THR D N   3374 81.65 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 232 8.24    -3.647  8.155   1
+ATOM C CA  . THR D 3 30 . 30 THR D CA  3375 80.57 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 233 6.901   -3.077  8.219   1
+ATOM C C   . THR D 3 30 . 30 THR D C   3376 81.84 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 234 6.408   -2.702  6.827   1
+ATOM O O   . THR D 3 30 . 30 THR D O   3377 81.69 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 235 5.255   -2.961  6.482   1
+ATOM C CB  . THR D 3 30 . 30 THR D CB  3378 80.16 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 236 6.869   -1.84   9.128   1
+ATOM O OG1 . THR D 3 30 . 30 THR D OG1 3379 71.75 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 237 7.294   -2.201  10.442  1
+ATOM C CG2 . THR D 3 30 . 30 THR D CG2 3380 72.39 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 238 5.458   -1.264  9.199   1
+ATOM N N   . LEU D 3 31 . 31 LEU D N   3381 80.05 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 239 7.28    -2.101  6.03    1
+ATOM C CA  . LEU D 3 31 . 31 LEU D CA  3382 79.25 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 240 6.923   -1.723  4.669   1
+ATOM C C   . LEU D 3 31 . 31 LEU D C   3383 80.26 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 241 6.598   -2.959  3.834   1
+ATOM O O   . LEU D 3 31 . 31 LEU D O   3384 79.7  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 242 5.668   -2.944  3.03    1
+ATOM C CB  . LEU D 3 31 . 31 LEU D CB  3385 79.34 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 243 8.055   -0.926  4.013   1
+ATOM C CG  . LEU D 3 31 . 31 LEU D CG  3386 75.46 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 244 8.275   0.475   4.584   1
+ATOM C CD1 . LEU D 3 31 . 31 LEU D CD1 3387 69.84 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 245 7.05    1.344   4.336   1
+ATOM C CD2 . LEU D 3 31 . 31 LEU D CD2 3388 70.3  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 246 9.506   1.116   3.955   1
+ATOM N N   . ARG D 3 32 . 32 ARG D N   3389 83.18 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 247 7.364   -4.033  4.039   1
+ATOM C CA  . ARG D 3 32 . 32 ARG D CA  3390 81.69 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 248 7.119   -5.277  3.317   1
+ATOM C C   . ARG D 3 32 . 32 ARG D C   3391 83.32 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 249 5.762   -5.847  3.708   1
+ATOM O O   . ARG D 3 32 . 32 ARG D O   3392 82.56 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 250 5.022   -6.348  2.864   1
+ATOM C CB  . ARG D 3 32 . 32 ARG D CB  3393 80.21 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 251 8.222   -6.298  3.616   1
+ATOM C CG  . ARG D 3 32 . 32 ARG D CG  3394 70.9  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 252 9.606   -5.851  3.167   1
+ATOM C CD  . ARG D 3 32 . 32 ARG D CD  3395 68.17 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 253 9.735   -5.807  1.654   1
+ATOM N NE  . ARG D 3 32 . 32 ARG D NE  3396 62.98 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 254 9.774   -7.151  1.077   1
+ATOM C CZ  . ARG D 3 32 . 32 ARG D CZ  3397 57.34 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 255 9.891   -7.391  -0.224  1
+ATOM N NH1 . ARG D 3 32 . 32 ARG D NH1 3398 53.01 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 256 9.961   -6.384  -1.086  1
+ATOM N NH2 . ARG D 3 32 . 32 ARG D NH2 3399 50.7  1.0 +1 -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 257 9.945   -8.638  -0.669  1
+ATOM N N   . SER D 3 33 . 33 SER D N   3400 83.08 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 258 5.44    -5.761  4.995   1
+ATOM C CA  . SER D 3 33 . 33 SER D CA  3401 81.79 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 259 4.159   -6.242  5.497   1
+ATOM C C   . SER D 3 33 . 33 SER D C   3402 83.1  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 260 3.015   -5.425  4.91    1
+ATOM O O   . SER D 3 33 . 33 SER D O   3403 82.1  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 261 1.977   -5.968  4.533   1
+ATOM C CB  . SER D 3 33 . 33 SER D CB  3404 80.54 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 262 4.128   -6.16   7.022   1
+ATOM O OG  . SER D 3 33 . 33 SER D OG  3405 71.08 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 263 2.894   -6.64   7.522   1
+ATOM N N   . ILE D 3 34 . 34 ILE D N   3406 79.98 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 264 3.212   -4.114  4.833   1
+ATOM C CA  . ILE D 3 34 . 34 ILE D CA  3407 79.28 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 265 2.211   -3.222  4.264   1
+ATOM C C   . ILE D 3 34 . 34 ILE D C   3408 79.67 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 266 1.951   -3.59   2.808   1
+ATOM O O   . ILE D 3 34 . 34 ILE D O   3409 79.69 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 267 0.802   -3.647  2.373   1
+ATOM C CB  . ILE D 3 34 . 34 ILE D CB  3410 80.19 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 268 2.649   -1.749  4.375   1
+ATOM C CG1 . ILE D 3 34 . 34 ILE D CG1 3411 77.0  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 269 2.621   -1.312  5.84    1
+ATOM C CG2 . ILE D 3 34 . 34 ILE D CG2 3412 76.75 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 270 1.744   -0.854  3.526   1
+ATOM C CD1 . ILE D 3 34 . 34 ILE D CD1 3413 73.25 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 271 3.206   0.068   6.082   1
+ATOM N N   . GLN D 3 35 . 35 GLN D N   3414 78.77 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 272 3.016   -3.844  2.061   1
+ATOM C CA  . GLN D 3 35 . 35 GLN D CA  3415 77.31 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 273 2.87    -4.214  0.658   1
+ATOM C C   . GLN D 3 35 . 35 GLN D C   3416 79.0  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 274 2.076   -5.507  0.516   1
+ATOM O O   . GLN D 3 35 . 35 GLN D O   3417 78.1  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 275 1.239   -5.632  -0.377  1
+ATOM C CB  . GLN D 3 35 . 35 GLN D CB  3418 75.49 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 276 4.239   -4.38   -0.004  1
+ATOM C CG  . GLN D 3 35 . 35 GLN D CG  3419 68.76 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 277 4.981   -3.074  -0.208  1
+ATOM C CD  . GLN D 3 35 . 35 GLN D CD  3420 65.73 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 278 6.281   -3.264  -0.962  1
+ATOM O OE1 . GLN D 3 35 . 35 GLN D OE1 3421 60.18 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 279 7.095   -4.12   -0.623  1
+ATOM N NE2 . GLN D 3 35 . 35 GLN D NE2 3422 57.54 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 280 6.492   -2.47   -2.0    1
+ATOM N N   . ASP D 3 36 . 36 ASP D N   3423 82.73 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 281 2.345   -6.46   1.4     1
+ATOM C CA  . ASP D 3 36 . 36 ASP D CA  3424 81.11 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 282 1.65    -7.742  1.37    1
+ATOM C C   . ASP D 3 36 . 36 ASP D C   3425 82.4  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 283 0.162   -7.552  1.652   1
+ATOM O O   . ASP D 3 36 . 36 ASP D O   3426 81.18 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 284 -0.691  -8.118  0.97    1
+ATOM C CB  . ASP D 3 36 . 36 ASP D CB  3427 79.89 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 285 2.261   -8.696  2.396   1
+ATOM C CG  . ASP D 3 36 . 36 ASP D CG  3428 75.04 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 286 1.653   -10.08  2.336   1
+ATOM O OD1 . ASP D 3 36 . 36 ASP D OD1 3429 68.14 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 287 1.756   -10.728 1.278   1
+ATOM O OD2 . ASP D 3 36 . 36 ASP D OD2 3430 68.43 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 288 1.076   -10.522 3.344   1
+ATOM N N   . GLN D 3 37 . 37 GLN D N   3431 82.95 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 289 -0.146  -6.751  2.67    1
+ATOM C CA  . GLN D 3 37 . 37 GLN D CA  3432 81.46 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 290 -1.53   -6.481  3.03    1
+ATOM C C   . GLN D 3 37 . 37 GLN D C   3433 82.43 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 291 -2.229  -5.687  1.937   1
+ATOM O O   . GLN D 3 37 . 37 GLN D O   3434 81.46 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 292 -3.396  -5.938  1.626   1
+ATOM C CB  . GLN D 3 37 . 37 GLN D CB  3435 80.65 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 293 -1.598  -5.725  4.355   1
+ATOM C CG  . GLN D 3 37 . 37 GLN D CG  3436 74.76 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 294 -1.124  -6.54   5.543   1
+ATOM C CD  . GLN D 3 37 . 37 GLN D CD  3437 71.75 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 295 -1.169  -5.75   6.835   1
+ATOM O OE1 . GLN D 3 37 . 37 GLN D OE1 3438 65.92 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 296 -0.473  -4.75   6.995   1
+ATOM N NE2 . GLN D 3 37 . 37 GLN D NE2 3439 63.29 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 297 -1.99   -6.188  7.775   1
+ATOM N N   . MET D 3 38 . 38 MET D N   3440 78.23 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 298 -1.518  -4.724  1.364   1
+ATOM C CA  . MET D 3 38 . 38 MET D CA  3441 77.49 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 299 -2.066  -3.914  0.282   1
+ATOM C C   . MET D 3 38 . 38 MET D C   3442 78.86 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 300 -2.427  -4.794  -0.901  1
+ATOM O O   . MET D 3 38 . 38 MET D O   3443 78.42 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 301 -3.489  -4.637  -1.494  1
+ATOM C CB  . MET D 3 38 . 38 MET D CB  3444 76.5  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 302 -1.058  -2.85   -0.157  1
+ATOM C CG  . MET D 3 38 . 38 MET D CG  3445 69.67 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 303 -0.939  -1.696  0.819   1
+ATOM S SD  . MET D 3 38 . 38 MET D SD  3446 66.82 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 304 -2.304  -0.523  0.674   1
+ATOM C CE  . MET D 3 38 . 38 MET D CE  3447 59.85 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 305 -1.849  0.34    -0.823  1
+ATOM N N   . GLY D 3 39 . 39 GLY D N   3448 78.45 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 306 -1.539  -5.722  -1.235  1
+ATOM C CA  . GLY D 3 39 . 39 GLY D CA  3449 77.15 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 307 -1.781  -6.618  -2.352  1
+ATOM C C   . GLY D 3 39 . 39 GLY D C   3450 79.26 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 308 -3.051  -7.426  -2.166  1
+ATOM O O   . GLY D 3 39 . 39 GLY D O   3451 77.64 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 309 -3.82   -7.622  -3.107  1
+ATOM N N   . ASP D 3 40 . 40 ASP D N   3452 80.7  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 310 -3.27   -7.889  -0.941  1
+ATOM C CA  . ASP D 3 40 . 40 ASP D CA  3453 79.02 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 311 -4.452  -8.68   -0.629  1
+ATOM C C   . ASP D 3 40 . 40 ASP D C   3454 80.38 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 312 -5.724  -7.843  -0.739  1
+ATOM O O   . ASP D 3 40 . 40 ASP D O   3455 78.66 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 313 -6.73   -8.297  -1.279  1
+ATOM C CB  . ASP D 3 40 . 40 ASP D CB  3456 77.68 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 314 -4.337  -9.265  0.78    1
+ATOM C CG  . ASP D 3 40 . 40 ASP D CG  3457 73.06 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 315 -5.501  -10.167 1.135   1
+ATOM O OD1 . ASP D 3 40 . 40 ASP D OD1 3458 66.37 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 316 -5.705  -11.175 0.434   1
+ATOM O OD2 . ASP D 3 40 . 40 ASP D OD2 3459 66.98 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 317 -6.208  -9.873  2.114   1
+ATOM N N   . LEU D 3 41 . 41 LEU D N   3460 78.9  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 318 -5.677  -6.626  -0.212  1
+ATOM C CA  . LEU D 3 41 . 41 LEU D CA  3461 77.8  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 319 -6.831  -5.738  -0.246  1
+ATOM C C   . LEU D 3 41 . 41 LEU D C   3462 78.44 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 320 -7.118  -5.226  -1.652  1
+ATOM O O   . LEU D 3 41 . 41 LEU D O   3463 76.41 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 321 -8.275  -5.165  -2.072  1
+ATOM C CB  . LEU D 3 41 . 41 LEU D CB  3464 77.5  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 322 -6.622  -4.55   0.699   1
+ATOM C CG  . LEU D 3 41 . 41 LEU D CG  3465 74.44 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 323 -6.531  -4.892  2.188   1
+ATOM C CD1 . LEU D 3 41 . 41 LEU D CD1 3466 68.34 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 324 -7.826  -5.518  2.674   1
+ATOM C CD2 . LEU D 3 41 . 41 LEU D CD2 3467 69.44 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 325 -6.222  -3.632  2.989   1
+ATOM N N   . LEU D 3 42 . 42 LEU D N   3468 76.12 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 326 -6.065  -4.853  -2.366  1
+ATOM C CA  . LEU D 3 42 . 42 LEU D CA  3469 74.89 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 327 -6.224  -4.328  -3.716  1
+ATOM C C   . LEU D 3 42 . 42 LEU D C   3470 76.19 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 328 -6.766  -5.373  -4.677  1
+ATOM O O   . LEU D 3 42 . 42 LEU D O   3471 74.48 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 329 -7.405  -5.031  -5.669  1
+ATOM C CB  . LEU D 3 42 . 42 LEU D CB  3472 74.14 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 330 -4.894  -3.774  -4.235  1
+ATOM C CG  . LEU D 3 42 . 42 LEU D CG  3473 70.3  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 331 -4.379  -2.546  -3.482  1
+ATOM C CD1 . LEU D 3 42 . 42 LEU D CD1 3474 64.71 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 332 -5.369  -1.397  -3.592  1
+ATOM C CD2 . LEU D 3 42 . 42 LEU D CD2 3475 65.14 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 333 -3.022  -2.123  -4.029  1
+ATOM N N   . ALA D 3 43 . 43 ALA D N   3476 78.32 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 334 -6.513  -6.647  -4.368  1
+ATOM C CA  . ALA D 3 43 . 43 ALA D CA  3477 76.74 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 335 -7.008  -7.728  -5.211  1
+ATOM C C   . ALA D 3 43 . 43 ALA D C   3478 78.14 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 336 -8.532  -7.789  -5.182  1
+ATOM O O   . ALA D 3 43 . 43 ALA D O   3479 76.24 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 337 -9.154  -8.397  -6.052  1
+ATOM C CB  . ALA D 3 43 . 43 ALA D CB  3480 75.88 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 338 -6.421  -9.056  -4.755  1
+ATOM N N   . GLN D 3 44 . 44 GLN D N   3481 76.89 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 339 -9.134  -7.163  -4.168  1
+ATOM C CA  . GLN D 3 44 . 44 GLN D CA  3482 75.15 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 340 -10.578 -7.149  -4.017  1
+ATOM C C   . GLN D 3 44 . 44 GLN D C   3483 76.5  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 341 -11.208 -5.946  -4.709  1
+ATOM O O   . GLN D 3 44 . 44 GLN D O   3484 74.3  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 342 -12.432 -5.831  -4.76   1
+ATOM C CB  . GLN D 3 44 . 44 GLN D CB  3485 73.99 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 343 -10.955 -7.145  -2.531  1
+ATOM C CG  . GLN D 3 44 . 44 GLN D CG  3486 68.59 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 344 -10.411 -8.337  -1.771  1
+ATOM C CD  . GLN D 3 44 . 44 GLN D CD  3487 64.91 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 345 -10.709 -8.271  -0.287  1
+ATOM O OE1 . GLN D 3 44 . 44 GLN D OE1 3488 59.66 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 346 -9.817  -8.391  0.548   1
+ATOM N NE2 . GLN D 3 44 . 44 GLN D NE2 3489 57.83 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 347 -11.977 -8.084  0.06    1
+ATOM N N   . LEU D 3 45 . 45 LEU D N   3490 73.18 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 348 -10.378 -5.054  -5.225  1
+ATOM C CA  . LEU D 3 45 . 45 LEU D CA  3491 71.66 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 349 -10.851 -3.856  -5.91   1
+ATOM C C   . LEU D 3 45 . 45 LEU D C   3492 72.72 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 350 -10.713 -4.009  -7.42   1
+ATOM O O   . LEU D 3 45 . 45 LEU D O   3493 70.49 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 351 -10.149 -4.984  -7.908  1
+ATOM C CB  . LEU D 3 45 . 45 LEU D CB  3494 71.2  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 352 -10.061 -2.626  -5.448  1
+ATOM C CG  . LEU D 3 45 . 45 LEU D CG  3495 68.29 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 353 -10.137 -2.293  -3.96   1
+ATOM C CD1 . LEU D 3 45 . 45 LEU D CD1 3496 63.01 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 354 -11.574 -2.019  -3.546  1
+ATOM C CD2 . LEU D 3 45 . 45 LEU D CD2 3497 63.61 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 355 -9.262  -1.082  -3.659  1
+ATOM N N   . THR D 3 46 . 46 THR D N   3498 74.7  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 356 -11.219 -3.026  -8.161  1
+ATOM C CA  . THR D 3 46 . 46 THR D CA  3499 72.88 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 357 -11.086 -3.038  -9.611  1
+ATOM C C   . THR D 3 46 . 46 THR D C   3500 74.82 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 358 -9.634  -2.765  -9.984  1
+ATOM O O   . THR D 3 46 . 46 THR D O   3501 72.4  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 359 -8.877  -2.193  -9.201  1
+ATOM C CB  . THR D 3 46 . 46 THR D CB  3502 71.25 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 360 -11.972 -1.972  -10.267 1
+ATOM O OG1 . THR D 3 46 . 46 THR D OG1 3503 63.38 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 361 -11.529 -0.674  -9.885  1
+ATOM C CG2 . THR D 3 46 . 46 THR D CG2 3504 63.66 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 362 -13.426 -2.161  -9.87   1
+ATOM N N   . GLU D 3 47 . 47 GLU D N   3505 74.35 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 363 -9.249  -3.18   -11.187 1
+ATOM C CA  . GLU D 3 47 . 47 GLU D CA  3506 72.26 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 364 -7.885  -2.973  -11.641 1
+ATOM C C   . GLU D 3 47 . 47 GLU D C   3507 74.31 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 365 -7.505  -1.5    -11.675 1
+ATOM O O   . GLU D 3 47 . 47 GLU D O   3508 72.38 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 366 -6.367  -1.139  -11.359 1
+ATOM C CB  . GLU D 3 47 . 47 GLU D CB  3509 71.02 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 367 -7.68   -3.599  -13.027 1
+ATOM C CG  . GLU D 3 47 . 47 GLU D CG  3510 63.55 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 368 -8.59   -3.023  -14.101 1
+ATOM C CD  . GLU D 3 47 . 47 GLU D CD  3511 59.68 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 369 -8.418  -3.716  -15.449 1
+ATOM O OE1 . GLU D 3 47 . 47 GLU D OE1 3512 54.96 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 370 -7.608  -4.652  -15.545 1
+ATOM O OE2 . GLU D 3 47 . 47 GLU D OE2 3513 53.43 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 371 -9.101  -3.324  -16.406 1
+ATOM N N   . ASP D 3 48 . 48 ASP D N   3514 74.07 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 372 -8.455  -0.642  -12.039 1
+ATOM C CA  . ASP D 3 48 . 48 ASP D CA  3515 72.1  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 373 -8.186  0.791   -12.099 1
+ATOM C C   . ASP D 3 48 . 48 ASP D C   3516 73.99 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 374 -7.89   1.367   -10.717 1
+ATOM O O   . ASP D 3 48 . 48 ASP D O   3517 71.22 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 375 -6.96   2.156   -10.545 1
+ATOM C CB  . ASP D 3 48 . 48 ASP D CB  3518 70.73 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 376 -9.365  1.543   -12.719 1
+ATOM C CG  . ASP D 3 48 . 48 ASP D CG  3519 66.18 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 377 -9.529  1.259   -14.2   1
+ATOM O OD1 . ASP D 3 48 . 48 ASP D OD1 3520 58.76 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 378 -8.544  0.851   -14.839 1
+ATOM O OD2 . ASP D 3 48 . 48 ASP D OD2 3521 60.62 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 379 -10.64  1.462   -14.724 1
+ATOM N N   . GLU D 3 49 . 49 GLU D N   3522 71.54 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 380 -8.698  0.967   -9.735  1
+ATOM C CA  . GLU D 3 49 . 49 GLU D CA  3523 69.19 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 381 -8.497  1.447   -8.376  1
+ATOM C C   . GLU D 3 49 . 49 GLU D C   3524 71.02 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 382 -7.188  0.923   -7.807  1
+ATOM O O   . GLU D 3 49 . 49 GLU D O   3525 69.23 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 383 -6.435  1.659   -7.169  1
+ATOM C CB  . GLU D 3 49 . 49 GLU D CB  3526 68.26 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 384 -9.657  1.018   -7.478  1
+ATOM C CG  . GLU D 3 49 . 49 GLU D CG  3527 63.29 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 385 -10.976 1.67    -7.832  1
+ATOM C CD  . GLU D 3 49 . 49 GLU D CD  3528 60.44 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 386 -12.111 1.195   -6.943  1
+ATOM O OE1 . GLU D 3 49 . 49 GLU D OE1 3529 55.9  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 387 -12.248 -0.027  -6.754  1
+ATOM O OE2 . GLU D 3 49 . 49 GLU D OE2 3530 55.1  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 388 -12.865 2.043   -6.435  1
+ATOM N N   . ALA D 3 50 . 50 ALA D N   3531 70.08 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 389 -6.919  -0.354  -8.04   1
+ATOM C CA  . ALA D 3 50 . 50 ALA D CA  3532 68.19 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 390 -5.697  -0.971  -7.547  1
+ATOM C C   . ALA D 3 50 . 50 ALA D C   3533 69.98 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 391 -4.458  -0.296  -8.117  1
+ATOM O O   . ALA D 3 50 . 50 ALA D O   3534 68.61 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 392 -3.502  -0.018  -7.392  1
+ATOM C CB  . ALA D 3 50 . 50 ALA D CB  3535 67.49 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 393 -5.691  -2.457  -7.887  1
+ATOM N N   . MET D 3 51 . 51 MET D N   3536 74.33 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 394 -4.475  -0.025  -9.418  1
+ATOM C CA  . MET D 3 51 . 51 MET D CA  3537 72.6  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 395 -3.34   0.618   -10.072 1
+ATOM C C   . MET D 3 51 . 51 MET D C   3538 74.94 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 396 -3.08   2.007   -9.51   1
+ATOM O O   . MET D 3 51 . 51 MET D O   3539 74.1  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 397 -1.931  2.43    -9.411  1
+ATOM C CB  . MET D 3 51 . 51 MET D CB  3540 71.16 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 398 -3.56   0.704   -11.583 1
+ATOM C CG  . MET D 3 51 . 51 MET D CG  3541 64.47 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 399 -3.449  -0.635  -12.293 1
+ATOM S SD  . MET D 3 51 . 51 MET D SD  3542 60.27 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 400 -1.832  -1.417  -12.068 1
+ATOM C CE  . MET D 3 51 . 51 MET D CE  3543 53.9  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 401 -0.76   -0.235  -12.874 1
+ATOM N N   . THR D 3 52 . 52 THR D N   3544 71.87 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 402 -4.151  2.708   -9.137  1
+ATOM C CA  . THR D 3 52 . 52 THR D CA  3545 69.82 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 403 -4.003  4.045   -8.572  1
+ATOM C C   . THR D 3 52 . 52 THR D C   3546 71.87 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 404 -3.217  3.997   -7.267  1
+ATOM O O   . THR D 3 52 . 52 THR D O   3547 70.56 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 405 -2.324  4.812   -7.033  1
+ATOM C CB  . THR D 3 52 . 52 THR D CB  3548 68.56 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 406 -5.371  4.691   -8.316  1
+ATOM O OG1 . THR D 3 52 . 52 THR D OG1 3549 62.25 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 407 -6.091  4.773   -9.545  1
+ATOM C CG2 . THR D 3 52 . 52 THR D CG2 3550 62.81 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 408 -5.212  6.087   -7.731  1
+ATOM N N   . TYR D 3 53 . 53 TYR D N   3551 68.83 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 409 -3.55   3.029   -6.418  1
+ATOM C CA  . TYR D 3 53 . 53 TYR D CA  3552 66.91 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 410 -2.859  2.872   -5.147  1
+ATOM C C   . TYR D 3 53 . 53 TYR D C   3553 68.46 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 411 -1.421  2.409   -5.352  1
+ATOM O O   . TYR D 3 53 . 53 TYR D O   3554 66.8  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 412 -0.505  2.917   -4.708  1
+ATOM C CB  . TYR D 3 53 . 53 TYR D CB  3555 66.5  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 413 -3.601  1.884   -4.249  1
+ATOM C CG  . TYR D 3 53 . 53 TYR D CG  3556 64.61 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 414 -4.869  2.44    -3.647  1
+ATOM C CD1 . TYR D 3 53 . 53 TYR D CD1 3557 60.82 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 415 -4.808  3.381   -2.626  1
+ATOM C CD2 . TYR D 3 53 . 53 TYR D CD2 3558 58.79 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 416 -6.117  2.024   -4.09   1
+ATOM C CE1 . TYR D 3 53 . 53 TYR D CE1 3559 57.39 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 417 -5.967  3.894   -2.059  1
+ATOM C CE2 . TYR D 3 53 . 53 TYR D CE2 3560 57.32 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 418 -7.278  2.532   -3.528  1
+ATOM C CZ  . TYR D 3 53 . 53 TYR D CZ  3561 57.58 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 419 -7.2    3.463   -2.513  1
+ATOM O OH  . TYR D 3 53 . 53 TYR D OH  3562 54.75 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 420 -8.352  3.965   -1.946  1
+ATOM N N   . TRP D 3 54 . 54 TRP D N   3563 68.55 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 421 -1.213  1.447   -6.247  1
+ATOM C CA  . TRP D 3 54 . 54 TRP D CA  3564 66.62 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 422 0.119   0.935   -6.518  1
+ATOM C C   . TRP D 3 54 . 54 TRP D C   3565 68.71 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 423 1.013   2.014   -7.105  1
+ATOM O O   . TRP D 3 54 . 54 TRP D O   3566 66.96 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 424 2.197   2.084   -6.783  1
+ATOM C CB  . TRP D 3 54 . 54 TRP D CB  3567 65.48 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 425 0.055   -0.266  -7.463  1
+ATOM C CG  . TRP D 3 54 . 54 TRP D CG  3568 63.4  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 426 -0.32   -1.542  -6.777  1
+ATOM C CD1 . TRP D 3 54 . 54 TRP D CD1 3569 57.45 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 427 -1.382  -2.345  -7.06   1
+ATOM C CD2 . TRP D 3 54 . 54 TRP D CD2 3570 59.71 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 428 0.377   -2.171  -5.689  1
+ATOM N NE1 . TRP D 3 54 . 54 TRP D NE1 3571 53.76 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 429 -1.395  -3.427  -6.216  1
+ATOM C CE2 . TRP D 3 54 . 54 TRP D CE2 3572 57.02 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 430 -0.327  -3.346  -5.364  1
+ATOM C CE3 . TRP D 3 54 . 54 TRP D CE3 3573 52.95 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 431 1.528   -1.848  -4.956  1
+ATOM C CZ2 . TRP D 3 54 . 54 TRP D CZ2 3574 53.48 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 432 0.08    -4.203  -4.34   1
+ATOM C CZ3 . TRP D 3 54 . 54 TRP D CZ3 3575 52.47 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 433 1.931   -2.698  -3.937  1
+ATOM C CH2 . TRP D 3 54 . 54 TRP D CH2 3576 52.81 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 434 1.212   -3.861  -3.637  1
+ATOM N N   . GLU D 3 55 . 55 GLU D N   3577 71.01 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 435 0.45    2.861   -7.964  1
+ATOM C CA  . GLU D 3 55 . 55 GLU D CA  3578 68.88 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 436 1.213   3.941   -8.572  1
+ATOM C C   . GLU D 3 55 . 55 GLU D C   3579 70.91 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 437 1.723   4.899   -7.507  1
+ATOM O O   . GLU D 3 55 . 55 GLU D O   3580 69.98 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 438 2.871   5.341   -7.554  1
+ATOM C CB  . GLU D 3 55 . 55 GLU D CB  3581 68.08 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 439 0.358   4.698   -9.587  1
+ATOM C CG  . GLU D 3 55 . 55 GLU D CG  3582 62.79 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 440 1.112   5.828   -10.279 1
+ATOM C CD  . GLU D 3 55 . 55 GLU D CD  3583 59.86 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 441 0.263   6.545   -11.315 1
+ATOM O OE1 . GLU D 3 55 . 55 GLU D OE1 3584 55.44 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 442 -0.974  6.485   -11.219 1
+ATOM O OE2 . GLU D 3 55 . 55 GLU D OE2 3585 54.45 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 443 0.839   7.174   -12.221 1
+ATOM N N   . ALA D 3 56 . 56 ALA D N   3586 66.23 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 444 0.862   5.22    -6.542  1
+ATOM C CA  . ALA D 3 56 . 56 ALA D CA  3587 63.89 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 445 1.243   6.122   -5.463  1
+ATOM C C   . ALA D 3 56 . 56 ALA D C   3588 66.21 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 446 2.376   5.53    -4.633  1
+ATOM O O   . ALA D 3 56 . 56 ALA D O   3589 64.99 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 447 3.321   6.229   -4.27   1
+ATOM C CB  . ALA D 3 56 . 56 ALA D CB  3590 63.05 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 448 0.04    6.418   -4.577  1
+ATOM N N   . MET D 3 57 . 57 MET D N   3591 65.04 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 449 2.289   4.238   -4.337  1
+ATOM C CA  . MET D 3 57 . 57 MET D CA  3592 63.42 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 450 3.321   3.565   -3.564  1
+ATOM C C   . MET D 3 57 . 57 MET D C   3593 65.34 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 451 4.624   3.476   -4.34   1
+ATOM O O   . MET D 3 57 . 57 MET D O   3594 63.48 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 452 5.701   3.616   -3.771  1
+ATOM C CB  . MET D 3 57 . 57 MET D CB  3595 62.59 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 453 2.86    2.166   -3.154  1
+ATOM C CG  . MET D 3 57 . 57 MET D CG  3596 58.95 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 454 1.724   2.167   -2.149  1
+ATOM S SD  . MET D 3 57 . 57 MET D SD  3597 55.52 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 455 1.204   0.505   -1.677  1
+ATOM C CE  . MET D 3 57 . 57 MET D CE  3598 50.75 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 456 2.644   -0.06   -0.779  1
+ATOM N N   . ASP D 3 58 . 58 ASP D N   3599 64.58 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 457 4.523   3.251   -5.642  1
+ATOM C CA  . ASP D 3 58 . 58 ASP D CA  3600 62.32 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 458 5.707   3.146   -6.489  1
+ATOM C C   . ASP D 3 58 . 58 ASP D C   3601 64.91 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 459 6.472   4.461   -6.534  1
+ATOM O O   . ASP D 3 58 . 58 ASP D O   3602 62.58 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 460 7.7     4.477   -6.484  1
+ATOM C CB  . ASP D 3 58 . 58 ASP D CB  3603 60.25 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 461 5.311   2.723   -7.905  1
+ATOM C CG  . ASP D 3 58 . 58 ASP D CG  3604 55.73 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 462 6.517   2.512   -8.797  1
+ATOM O OD1 . ASP D 3 58 . 58 ASP D OD1 3605 51.34 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 463 7.309   1.592   -8.515  1
+ATOM O OD2 . ASP D 3 58 . 58 ASP D OD2 3606 51.95 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 464 6.673   3.26    -9.777  1
+ATOM N N   . LYS D 3 59 . 59 LYS D N   3607 62.74 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 465 5.742   5.561   -6.62   1
+ATOM C CA  . LYS D 3 59 . 59 LYS D CA  3608 60.66 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 466 6.365   6.877   -6.658  1
+ATOM C C   . LYS D 3 59 . 59 LYS D C   3609 62.86 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 467 7.018   7.207   -5.324  1
+ATOM O O   . LYS D 3 59 . 59 LYS D O   3610 59.87 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 468 8.041   7.89    -5.275  1
+ATOM C CB  . LYS D 3 59 . 59 LYS D CB  3611 59.3  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 469 5.335   7.948   -7.021  1
+ATOM C CG  . LYS D 3 59 . 59 LYS D CG  3612 54.8  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 470 4.858   7.855   -8.468  1
+ATOM C CD  . LYS D 3 59 . 59 LYS D CD  3613 52.02 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 471 3.966   9.028   -8.847  1
+ATOM C CE  . LYS D 3 59 . 59 LYS D CE  3614 47.22 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 472 2.669   9.025   -8.06   1
+ATOM N NZ  . LYS D 3 59 . 59 LYS D NZ  3615 43.84 1.0 +1 -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 473 1.766   10.123  -8.487  1
+ATOM N N   . ALA D 3 60 . 60 ALA D N   3616 58.09 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 474 6.405   6.737   -4.241  1
+ATOM C CA  . ALA D 3 60 . 60 ALA D CA  3617 55.68 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 475 6.938   6.981   -2.907  1
+ATOM C C   . ALA D 3 60 . 60 ALA D C   3618 58.35 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 476 8.183   6.157   -2.633  1
+ATOM O O   . ALA D 3 60 . 60 ALA D O   3619 55.32 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 477 9.064   6.578   -1.883  1
+ATOM C CB  . ALA D 3 60 . 60 ALA D CB  3620 54.42 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 478 5.871   6.677   -1.863  1
+ATOM N N   . ALA D 3 61 . 61 ALA D N   3621 54.04 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 479 8.09    4.988   -3.186  1
+ATOM C CA  . ALA D 3 61 . 61 ALA D CA  3622 51.5  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 480 9.231   4.119   -3.014  1
+ATOM C C   . ALA D 3 61 . 61 ALA D C   3623 54.3  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 481 10.423  4.745   -3.682  1
+ATOM O O   . ALA D 3 61 . 61 ALA D O   3624 50.7  1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 482 11.536  4.729   -3.17   1
+ATOM C CB  . ALA D 3 61 . 61 ALA D CB  3625 50.67 1.0 ?  -1 -1 False <M> . . -1 False False -1 nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan 483 8.931   2.746   -3.563  1
+#
+_cell.length_a      144.156
+_cell.length_b      144.156
+_cell.length_c      119.592
+_cell.angle_alpha   90.0
+_cell.angle_beta    90.0
+_cell.angle_gamma   90.0
+#
+loop_
+_condition_coordinate_1_atom.idx0 
+_condition_coordinate_1_atom.val0 
+_condition_coordinate_1_atom.val1 
+_condition_coordinate_1_atom.val2 
+0   nan nan nan
+1   nan nan nan
+2   nan nan nan
+3   nan nan nan
+4   nan nan nan
+5   nan nan nan
+6   nan nan nan
+7   nan nan nan
+8   nan nan nan
+9   nan nan nan
+10  nan nan nan
+11  nan nan nan
+12  nan nan nan
+13  nan nan nan
+14  nan nan nan
+15  nan nan nan
+16  nan nan nan
+17  nan nan nan
+18  nan nan nan
+19  nan nan nan
+20  nan nan nan
+21  nan nan nan
+22  nan nan nan
+23  nan nan nan
+24  nan nan nan
+25  nan nan nan
+26  nan nan nan
+27  nan nan nan
+28  nan nan nan
+29  nan nan nan
+30  nan nan nan
+31  nan nan nan
+32  nan nan nan
+33  nan nan nan
+34  nan nan nan
+35  nan nan nan
+36  nan nan nan
+37  nan nan nan
+38  nan nan nan
+39  nan nan nan
+40  nan nan nan
+41  nan nan nan
+42  nan nan nan
+43  nan nan nan
+44  nan nan nan
+45  nan nan nan
+46  nan nan nan
+47  nan nan nan
+48  nan nan nan
+49  nan nan nan
+50  nan nan nan
+51  nan nan nan
+52  nan nan nan
+53  nan nan nan
+54  nan nan nan
+55  nan nan nan
+56  nan nan nan
+57  nan nan nan
+58  nan nan nan
+59  nan nan nan
+60  nan nan nan
+61  nan nan nan
+62  nan nan nan
+63  nan nan nan
+64  nan nan nan
+65  nan nan nan
+66  nan nan nan
+67  nan nan nan
+68  nan nan nan
+69  nan nan nan
+70  nan nan nan
+71  nan nan nan
+72  nan nan nan
+73  nan nan nan
+74  nan nan nan
+75  nan nan nan
+76  nan nan nan
+77  nan nan nan
+78  nan nan nan
+79  nan nan nan
+80  nan nan nan
+81  nan nan nan
+82  nan nan nan
+83  nan nan nan
+84  nan nan nan
+85  nan nan nan
+86  nan nan nan
+87  nan nan nan
+88  nan nan nan
+89  nan nan nan
+90  nan nan nan
+91  nan nan nan
+92  nan nan nan
+93  nan nan nan
+94  nan nan nan
+95  nan nan nan
+96  nan nan nan
+97  nan nan nan
+98  nan nan nan
+99  nan nan nan
+100 nan nan nan
+101 nan nan nan
+102 nan nan nan
+103 nan nan nan
+104 nan nan nan
+105 nan nan nan
+106 nan nan nan
+107 nan nan nan
+108 nan nan nan
+109 nan nan nan
+110 nan nan nan
+111 nan nan nan
+112 nan nan nan
+113 nan nan nan
+114 nan nan nan
+115 nan nan nan
+116 nan nan nan
+117 nan nan nan
+118 nan nan nan
+119 nan nan nan
+120 nan nan nan
+121 nan nan nan
+122 nan nan nan
+123 nan nan nan
+124 nan nan nan
+125 nan nan nan
+126 nan nan nan
+127 nan nan nan
+128 nan nan nan
+129 nan nan nan
+130 nan nan nan
+131 nan nan nan
+132 nan nan nan
+133 nan nan nan
+134 nan nan nan
+135 nan nan nan
+136 nan nan nan
+137 nan nan nan
+138 nan nan nan
+139 nan nan nan
+140 nan nan nan
+141 nan nan nan
+142 nan nan nan
+143 nan nan nan
+144 nan nan nan
+145 nan nan nan
+146 nan nan nan
+147 nan nan nan
+148 nan nan nan
+149 nan nan nan
+150 nan nan nan
+151 nan nan nan
+152 nan nan nan
+153 nan nan nan
+154 nan nan nan
+155 nan nan nan
+156 nan nan nan
+157 nan nan nan
+158 nan nan nan
+159 nan nan nan
+160 nan nan nan
+161 nan nan nan
+162 nan nan nan
+163 nan nan nan
+164 nan nan nan
+165 nan nan nan
+166 nan nan nan
+167 nan nan nan
+168 nan nan nan
+169 nan nan nan
+170 nan nan nan
+171 nan nan nan
+172 nan nan nan
+173 nan nan nan
+174 nan nan nan
+175 nan nan nan
+176 nan nan nan
+177 nan nan nan
+178 nan nan nan
+179 nan nan nan
+180 nan nan nan
+181 nan nan nan
+182 nan nan nan
+183 nan nan nan
+184 nan nan nan
+185 nan nan nan
+186 nan nan nan
+187 nan nan nan
+188 nan nan nan
+189 nan nan nan
+190 nan nan nan
+191 nan nan nan
+192 nan nan nan
+193 nan nan nan
+194 nan nan nan
+195 nan nan nan
+196 nan nan nan
+197 nan nan nan
+198 nan nan nan
+199 nan nan nan
+200 nan nan nan
+201 nan nan nan
+202 nan nan nan
+203 nan nan nan
+204 nan nan nan
+205 nan nan nan
+206 nan nan nan
+207 nan nan nan
+208 nan nan nan
+209 nan nan nan
+210 nan nan nan
+211 nan nan nan
+212 nan nan nan
+213 nan nan nan
+214 nan nan nan
+215 nan nan nan
+216 nan nan nan
+217 nan nan nan
+218 nan nan nan
+219 nan nan nan
+220 nan nan nan
+221 nan nan nan
+222 nan nan nan
+223 nan nan nan
+224 nan nan nan
+225 nan nan nan
+226 nan nan nan
+227 nan nan nan
+228 nan nan nan
+229 nan nan nan
+230 nan nan nan
+231 nan nan nan
+232 nan nan nan
+233 nan nan nan
+234 nan nan nan
+235 nan nan nan
+236 nan nan nan
+237 nan nan nan
+238 nan nan nan
+239 nan nan nan
+240 nan nan nan
+241 nan nan nan
+242 nan nan nan
+243 nan nan nan
+244 nan nan nan
+245 nan nan nan
+246 nan nan nan
+247 nan nan nan
+248 nan nan nan
+249 nan nan nan
+250 nan nan nan
+251 nan nan nan
+252 nan nan nan
+253 nan nan nan
+254 nan nan nan
+255 nan nan nan
+256 nan nan nan
+257 nan nan nan
+258 nan nan nan
+259 nan nan nan
+260 nan nan nan
+261 nan nan nan
+262 nan nan nan
+263 nan nan nan
+264 nan nan nan
+265 nan nan nan
+266 nan nan nan
+267 nan nan nan
+268 nan nan nan
+269 nan nan nan
+270 nan nan nan
+271 nan nan nan
+272 nan nan nan
+273 nan nan nan
+274 nan nan nan
+275 nan nan nan
+276 nan nan nan
+277 nan nan nan
+278 nan nan nan
+279 nan nan nan
+280 nan nan nan
+281 nan nan nan
+282 nan nan nan
+283 nan nan nan
+284 nan nan nan
+285 nan nan nan
+286 nan nan nan
+287 nan nan nan
+288 nan nan nan
+289 nan nan nan
+290 nan nan nan
+291 nan nan nan
+292 nan nan nan
+293 nan nan nan
+294 nan nan nan
+295 nan nan nan
+296 nan nan nan
+297 nan nan nan
+298 nan nan nan
+299 nan nan nan
+300 nan nan nan
+301 nan nan nan
+302 nan nan nan
+303 nan nan nan
+304 nan nan nan
+305 nan nan nan
+306 nan nan nan
+307 nan nan nan
+308 nan nan nan
+309 nan nan nan
+310 nan nan nan
+311 nan nan nan
+312 nan nan nan
+313 nan nan nan
+314 nan nan nan
+315 nan nan nan
+316 nan nan nan
+317 nan nan nan
+318 nan nan nan
+319 nan nan nan
+320 nan nan nan
+321 nan nan nan
+322 nan nan nan
+323 nan nan nan
+324 nan nan nan
+325 nan nan nan
+326 nan nan nan
+327 nan nan nan
+328 nan nan nan
+329 nan nan nan
+330 nan nan nan
+331 nan nan nan
+332 nan nan nan
+333 nan nan nan
+334 nan nan nan
+335 nan nan nan
+336 nan nan nan
+337 nan nan nan
+338 nan nan nan
+339 nan nan nan
+340 nan nan nan
+341 nan nan nan
+342 nan nan nan
+343 nan nan nan
+344 nan nan nan
+345 nan nan nan
+346 nan nan nan
+347 nan nan nan
+348 nan nan nan
+349 nan nan nan
+350 nan nan nan
+351 nan nan nan
+352 nan nan nan
+353 nan nan nan
+354 nan nan nan
+355 nan nan nan
+356 nan nan nan
+357 nan nan nan
+358 nan nan nan
+359 nan nan nan
+360 nan nan nan
+361 nan nan nan
+362 nan nan nan
+363 nan nan nan
+364 nan nan nan
+365 nan nan nan
+366 nan nan nan
+367 nan nan nan
+368 nan nan nan
+369 nan nan nan
+370 nan nan nan
+371 nan nan nan
+372 nan nan nan
+373 nan nan nan
+374 nan nan nan
+375 nan nan nan
+376 nan nan nan
+377 nan nan nan
+378 nan nan nan
+379 nan nan nan
+380 nan nan nan
+381 nan nan nan
+382 nan nan nan
+383 nan nan nan
+384 nan nan nan
+385 nan nan nan
+386 nan nan nan
+387 nan nan nan
+388 nan nan nan
+389 nan nan nan
+390 nan nan nan
+391 nan nan nan
+392 nan nan nan
+393 nan nan nan
+394 nan nan nan
+395 nan nan nan
+396 nan nan nan
+397 nan nan nan
+398 nan nan nan
+399 nan nan nan
+400 nan nan nan
+401 nan nan nan
+402 nan nan nan
+403 nan nan nan
+404 nan nan nan
+405 nan nan nan
+406 nan nan nan
+407 nan nan nan
+408 nan nan nan
+409 nan nan nan
+410 nan nan nan
+411 nan nan nan
+412 nan nan nan
+413 nan nan nan
+414 nan nan nan
+415 nan nan nan
+416 nan nan nan
+417 nan nan nan
+418 nan nan nan
+419 nan nan nan
+420 nan nan nan
+421 nan nan nan
+422 nan nan nan
+423 nan nan nan
+424 nan nan nan
+425 nan nan nan
+426 nan nan nan
+427 nan nan nan
+428 nan nan nan
+429 nan nan nan
+430 nan nan nan
+431 nan nan nan
+432 nan nan nan
+433 nan nan nan
+434 nan nan nan
+435 nan nan nan
+436 nan nan nan
+437 nan nan nan
+438 nan nan nan
+439 nan nan nan
+440 nan nan nan
+441 nan nan nan
+442 nan nan nan
+443 nan nan nan
+444 nan nan nan
+445 nan nan nan
+446 nan nan nan
+447 nan nan nan
+448 nan nan nan
+449 nan nan nan
+450 nan nan nan
+451 nan nan nan
+452 nan nan nan
+453 nan nan nan
+454 nan nan nan
+455 nan nan nan
+456 nan nan nan
+457 nan nan nan
+458 nan nan nan
+459 nan nan nan
+460 nan nan nan
+461 nan nan nan
+462 nan nan nan
+463 nan nan nan
+464 nan nan nan
+465 nan nan nan
+466 nan nan nan
+467 nan nan nan
+468 nan nan nan
+469 nan nan nan
+470 nan nan nan
+471 nan nan nan
+472 nan nan nan
+473 nan nan nan
+474 nan nan nan
+475 nan nan nan
+476 nan nan nan
+477 nan nan nan
+478 nan nan nan
+479 nan nan nan
+480 nan nan nan
+481 nan nan nan
+482 nan nan nan
+483 nan nan nan
+#
+loop_
+_annotation_coords-with-insertion_1_atom.idx0 
+_annotation_coords-with-insertion_1_atom.val0 
+_annotation_coords-with-insertion_1_atom.val1 
+_annotation_coords-with-insertion_1_atom.val2 
+0   -1.7809051   47.77742  6.818573
+1   -0.9068817   46.94246  7.6632996
+2   -1.0899872   45.438553 7.341034
+3   -0.091452    44.70613  7.262909
+4   -1.1790985   47.215897 9.15744
+5   -0.31850278  46.415115 10.075409
+6   -0.547995    46.7386   11.56955
+7   -1.4537567   47.530838 11.862518
+8   0.21616518   46.175858 12.409393
+9   -2.2780538   45.015507 7.1185837
+10  -2.5551534   43.609257 6.832939
+11  -1.9838643   43.206425 5.4657516
+12  -1.3295674   42.163944 5.348564
+13  -4.0590596   43.330936 6.900078
+14  -4.469216    41.870975 6.6303024
+15  -3.790505    40.913944 7.570244
+16  -5.953591    41.744022 6.705986
+17  -2.1201446   44.149952 4.45221
+18  -1.5903593   43.805714 3.124085
+19  -0.06692186  43.787174 3.1501775
+20  0.54831254   42.970753 2.4600224
+21  -2.0932891   44.782276 2.054749
+22  -3.6118436   44.733448 1.8789679
+23  -4.1098905   43.351612 1.4639288
+24  -3.4360623   42.702198 0.66314757
+25  -5.242703    42.926807 1.9424444
+26  0.6135256    44.743446 3.9495916
+27  2.0686038    44.758247 4.0728827
+28  2.5788574    43.449654 4.6661444
+29  3.621338     42.932076 4.25965
+30  2.5031738    45.935005 4.922492
+31  3.9436035    45.930122 5.073859
+32  1.7869382    42.83712  5.7334657
+33  2.1385007    41.557823 6.341376
+34  2.0698361    40.444542 5.3062196
+35  2.9539304    39.594933 5.242743
+36  1.2058835    41.27218  7.5181336
+37  1.4353757    39.975792 8.265203
+38  2.83186      39.946495 8.880438
+39  0.3904538    39.829308 9.368719
+40  1.0211892    40.46643  4.50424
+41  0.88447046   39.44104  3.4495525
+42  2.0221658    39.549683 2.4290447
+43  2.5055642    38.527954 1.9456464
+44  -0.46318576  39.570435 2.7513103
+45  -1.654592    39.226196 3.6051922
+46  -2.9631858   39.376648 3.18466
+47  -1.6936545   38.69397  4.846037
+48  -3.763967    38.97473  4.138029
+49  -3.0217795   38.562134 5.1487713
+50  2.4786506    40.65495  2.1014893
+51  3.5968146    40.825848 1.1639894
+52  4.885877     40.25944  1.7523682
+53  5.676893     39.639324 1.0291017
+54  3.776258     42.31999  0.8173097
+55  2.6544318    42.866863 -0.061596557
+56  2.7667365    44.380535 -0.28132313
+57  3.739637     45.005535 0.26066905
+58  1.8780646    44.94694  -0.9746825
+59  5.1116457    40.543083 3.080431
+60  6.298169     39.993767 3.7396107
+61  6.2639894    38.460564 3.7380848
+62  7.2796144    37.816032 3.4893665
+63  6.391553     40.516228 5.165392
+64  6.68147      42.01525  5.2532825
+65  6.6985598    42.53283  6.669298
+66  7.3870363    41.966423 7.5482044
+67  5.944165     43.548454 6.9427357
+68  5.069299     37.82825  4.049783
+69  4.9045043    36.373173 4.0407805
+70  5.1950316    35.83118  2.644296
+71  5.9103637    34.83997  2.488046
+72  3.4982543    35.980106 4.5144134
+73  3.3420043    36.307255 6.023202
+74  3.2345824    34.47864  4.2666106
+75  1.9162232    36.22669  6.511483
+76  4.67964      36.48627  1.6419548
+77  4.8896008    36.04926  0.26500162
+78  6.383741     36.071995 -0.09144367
+79  6.872022     35.175236 -0.7701546
+80  4.0937023    36.923283 -0.6920296
+81  7.0968485    37.151505 0.3028872
+82  8.52263      37.260147 0.009918438
+83  9.313645     36.12245  0.6544497
+84  10.212083    35.56093  0.021209942
+85  9.057298     38.61757  0.47866845
+86  8.962018     35.725414 1.8517425
+87  9.645612     34.612133 2.5109222
+88  9.388043     33.293774 1.7736175
+89  10.295027    32.483227 1.632016
+90  9.220807     34.511425 3.975766
+91  9.789044     35.588696 4.893735
+92  9.179303     35.471508 6.280453
+93  11.296003    35.486156 4.9816256
+94  8.155658     33.057064 1.312609
+95  7.843158     31.83636  0.5362419
+96  8.624408     31.815609 -0.78211755
+97  9.112689     30.762142 -1.1727426
+98  6.3392515    31.727718 0.27256998
+99  5.5287046    31.465267 1.5567496
+100 4.0540953    31.177181 1.2442496
+101 3.878314     29.883236 0.57057416
+102 3.8197203    28.71136  1.1856558
+103 3.8978453    28.633236 2.508898
+104 3.722064     27.59808  0.4501823
+105 8.785913     33.006676 -1.4568496
+106 9.576929     33.08602  -2.6873183
+107 11.041773    32.744225 -2.4041152
+108 11.666773    32.016685 -3.190248
+109 9.458521     34.482506 -3.3172011
+110 8.082788     34.707115 -3.6687636
+111 10.323999    34.619225 -4.5525527
+112 11.629305    33.328487 -1.3246626
+113 13.006258    33.011105 -0.9364789
+114 13.16617     31.507198 -0.6654828
+115 14.158602    30.90173  -1.0689251
+116 13.392       33.826534 0.30375546
+117 14.83243     33.597042 0.7529742
+118 15.223055    34.466183 1.9346148
+119 14.392977    35.218136 2.4814897
+120 16.46329     34.388058 2.344771
+121 12.245387    30.886324 0.014687777
+122 12.221431    29.450777 0.31498075
+123 12.269954    28.625582 -0.9838474
+124 13.061275    27.673433 -1.0912693
+125 10.932368    29.139498 1.1059964
+126 10.756587    27.732027 1.6040432
+127 11.31811     26.599215 1.1352932
+128 9.828853     27.32187  2.6391995
+129 10.834712    25.524996 1.818887
+130 9.906978     25.954683 2.7661526
+131 8.979243     28.034761 3.4985745
+132 9.155025     25.232027 3.7134182
+133 8.217525     27.331636 4.4360743
+134 8.315181     25.935152 4.5141993
+135 11.425961    28.995224 -1.9550076
+136 11.366756    28.25792  -3.2050076
+137 12.724178    28.273178 -3.9423122
+138 12.958553    27.403427 -4.7675076
+139 10.263241    28.821884 -4.108328
+140 8.866756     28.532578 -3.5761013
+141 8.710506     27.63292  -2.7338161
+142 7.9097247    29.205185 -3.9862576
+143 13.569048    29.292953 -3.6374905
+144 14.897173    29.351547 -4.2502837
+145 15.839556    28.301743 -3.6789944
+146 16.86983     28.003891 -4.297281
+147 15.492876    30.748032 -4.051309
+148 14.715288    31.851547 -4.762979
+149 15.229204    33.238266 -4.450479
+150 16.112993    33.414047 -3.6204007
+151 14.672564    34.21483  -5.0998926
+152 15.522298    27.801876 -2.561348
+153 16.39632     26.830196 -1.9021683
+154 16.113117    25.39465  -2.3294144
+155 16.84554     24.486446 -1.9133835
+156 16.266926    26.955318 -0.37873074
+157 16.667316    28.304806 0.21697238
+158 16.39159     28.314571 1.711113
+159 18.124836    28.617306 -0.066230744
+160 15.023844    25.081123 -3.0837965
+161 14.572184    23.70417  -3.3438063
+162 15.582926    22.859444 -4.110408
+163 15.5389805   21.624092 -4.0176344
+164 13.224527    23.68296  -4.076228
+165 12.150309    24.348701 -3.213191
+166 13.292887    24.314522 -5.43365
+167 16.513988    23.48376  -4.8657103
+168 17.485668    22.751339 -5.6713743
+169 18.891918    22.749966 -5.0659056
+170 19.858715    22.465694 -5.76842
+171 17.542126    23.334835 -7.08739
+172 16.235668    23.127316 -7.86864
+173 15.522778    22.138546 -7.6147337
+174 15.932934    24.001339 -8.718249
+175 18.967876    23.206085 -3.7947645
+176 20.266705    23.347687 -3.1502333
+177 20.390606    22.376007 -1.9978895
+178 19.436626    21.726593 -1.6072645
+179 20.454693    24.783234 -2.6717176
+180 20.368633    25.808624 -3.7996473
+181 20.534039    27.214874 -3.3333387
+182 20.950298    27.46878  -2.222499
+183 20.219097    28.152374 -4.1658583
+184 21.667591    22.278803 -1.5640903
+185 21.94469     21.355951 -0.4703403
+186 23.067738    21.880854 0.41344875
+187 23.7318      22.869623 0.06676905
+188 22.30846     19.978998 -1.0318638
+189 23.50719     20.027826 -1.778934
+190 23.27899     21.20138  1.6388962
+191 24.367857    21.51266  2.5763962
+192 23.899107    22.230433 3.8361619
+193 22.727232    22.60641  3.9728806
+194 24.785976    22.34229  4.7999043
+195 24.486904    22.928228 6.108498
+196 23.969326    24.363775 5.9968038
+197 23.100185    24.783697 6.792092
+198 25.722256    22.862005 6.992287
+199 24.541674    25.101284 5.04218
+200 24.121752    26.497768 4.8627367
+201 22.656908    26.57162  4.4525805
+202 21.89519     27.410854 4.9579515
+203 25.02019     27.191128 3.8178146
+204 24.65642     28.646206 3.5834396
+205 25.547533    29.310268 2.5385177
+206 26.533861    28.655972 2.0697677
+207 25.303392    30.462612 2.167424
+208 22.287748    25.756245 3.51311
+209 20.90103     25.726643 3.04436
+210 19.96353     25.370197 4.2064695
+211 18.938139    26.036701 4.401782
+212 20.741117    24.735432 1.8676021
+213 19.27017     24.588947 1.4818599
+214 21.555326    25.221272 0.65178186
+215 20.27081     24.310675 5.0458555
+216 19.430967    23.888311 6.1884336
+217 19.266172    25.03089  7.2040586
+218 18.161436    25.265265 7.69234
+219 20.036434    22.648077 6.857379
+220 19.207579    22.159796 8.043902
+221 19.792295    20.90003  8.668902
+222 20.710262    20.294561 8.102496
+223 19.275328    20.509405 9.743121
+224 20.376417    25.802944 7.473654
+225 20.326979    26.896694 8.450216
+226 19.511549    28.06857  7.920431
+227 18.764479    28.703335 8.685812
+228 21.742994    27.333706 8.823751
+229 22.46565     26.313198 9.661154
+230 21.850416    25.50021  10.344748
+231 23.803541    26.344936 9.6172085
+232 19.614586    28.378592 6.5883064
+233 18.833336    29.462576 5.9681892
+234 17.339195    29.128103 6.0222054
+235 16.509117    29.975271 6.392994
+236 19.277672    29.684744 4.513111
+237 20.669273    30.072927 4.5033455
+238 18.450035    30.7907   3.8490486
+239 16.990923    27.859451 5.688102
+240 15.584673    27.43953  5.6948156
+241 15.015825    27.46257  7.120597
+242 13.89522     27.959549 7.3354406
+243 15.438189    26.03328  5.072257
+244 14.002642    25.476639 5.0502844
+245 13.026079    26.443436 4.3666906
+246 13.973345    24.099686 4.386222
+247 15.775007    27.05921  8.119735
+248 15.342878    27.10285  9.53575
+249 15.088972    28.557928 9.9629965
+250 14.092878    28.841131 10.624618
+251 16.412214    26.448553 10.439071
+252 16.011824    26.419256 11.918563
+253 17.071394    25.725897 12.758407
+254 17.10069     24.270819 12.543563
+255 18.03819     23.606756 11.801375
+256 19.014753    24.270819 11.215438
+257 17.940535    22.298162 11.63536
+258 15.985767    29.567036 9.473897
+259 15.8002205   30.983051 9.798604
+260 14.520924    31.544575 9.14919
+261 13.788502    32.330708 9.765798
+262 17.03069     31.764301 9.344502
+263 16.850025    33.141254 9.6032915
+264 14.245664    31.079285 7.811883
+265 13.044492    31.52362  7.108758
+266 11.804257    31.013367 7.8265314
+267 10.827695    31.757996 8.007195
+268 13.064328    31.057312 5.643914
+269 14.167539    31.777527 4.87243
+270 11.6968355   31.307556 4.9798517
+271 14.450742    31.19403  3.4954767
+272 11.823363    29.747915 8.271617
+273 10.675902    29.16686  8.999156
+274 10.391479    29.933462 10.297984
+275 9.23059      30.148306 10.639781
+276 10.923705    27.682486 9.292125
+277 10.857787    26.813345 8.037242
+278 11.144652    25.338736 8.344859
+279 11.510863    24.987173 9.445933
+280 10.974975    24.518423 7.3682966
+281 11.415534    30.287926 11.050474
+282 11.247077    31.049644 12.290709
+283 10.597663    32.3973   12.006285
+284 9.665046     32.817223 12.71063
+285 12.594733    31.244957 12.984068
+286 13.151374    29.96566  13.579771
+287 12.360358    28.989098 13.794615
+288 14.372077    29.921715 13.853209
+289 11.088921    33.11485  10.960245
+290 10.520073    34.413677 10.58671
+291 9.07476      34.266582 10.115519
+292 8.225151     35.067974 10.490274
+293 11.359917    35.053326 9.483194
+294 12.746635    35.49278  9.937296
+295 13.586479    36.025005 8.780069
+296 13.156792    36.894146 8.067179
+297 14.738823    35.44395  8.604288
+298 8.791219     33.221252 9.2611475
+299 7.433797     32.942932 8.775308
+300 6.4816484    32.691467 9.956948
+301 5.3830156    33.204163 9.966714
+302 7.4765215    31.731997 7.852456
+303 6.1545       31.370668 7.232339
+304 5.715047     32.447327 5.8846827
+305 6.850301     31.854067 4.576089
+306 6.90696      31.900322 11.01336
+307 6.1110616    31.595146 12.209649
+308 5.7375264    32.85491  12.971368
+309 4.5973897    33.001396 13.415704
+310 6.711976     33.801147 13.078517
+311 6.4336557    35.060913 13.771876
+312 5.413148     35.900757 13.005275
+313 4.5195932    36.51599  13.615626
+314 7.732484     35.85193  13.964747
+315 8.689515     35.204956 14.9584
+316 8.230531     34.37732  15.793361
+317 9.910218     35.55652  14.919337
+318 5.520509     35.915733 11.627226
+319 4.5927744    36.696983 10.811796
+320 3.19629      36.08419  10.812254
+321 2.2001963    36.81051  10.908232
+322 5.125001     36.82882  9.386015
+323 6.3896494    37.68331  9.239531
+324 6.926759     37.57589  7.823515
+325 6.145509     39.128624 9.615507
+326 3.0741234    34.767174 10.671624
+327 1.7655295    34.088463 10.664987
+328 1.0477561    34.233727 12.012643
+329 -0.18759549  34.281334 12.051705
+330 1.9400901    32.604088 10.318307
+331 2.3343773    32.33065  8.868112
+332 2.7079124    30.865805 8.702096
+333 1.2113303    32.69198  7.9110804
+334 1.7875034    34.325783 13.178061
+335 1.201566     34.484474 14.506186
+336 0.5326206    35.841896 14.684408
+337 -0.2535122   36.017677 15.629232
+338 2.261136     34.262306 15.585287
+339 0.8578224    36.733356 13.851643
+340 0.22793965   38.051716 13.941364
+341 -1.1685448   38.07613  13.321247
+342 -1.891201    39.062458 13.4799385
+343 1.1117287    39.106403 13.267536
+344 2.4740334    39.267536 13.912067
+345 3.3138773    40.31734  13.248005
+346 2.8060648    41.293903 12.730427
+347 4.6029396    40.170856 13.29195
+348 -1.6201546   37.042194 12.599123
+349 -2.938514    36.97231  11.964357
+350 -3.9883187   36.464497 12.955568
+351 -3.6855843   35.60512  13.800295
+352 -2.910743    36.029926 10.743654
+353 -1.9912484   36.4352   9.5913105
+354 -1.9668343   35.312153 8.546389
+355 -2.4502327   37.73891  8.956545
+356 -5.2479687   37.05771  12.845969
+357 -6.3954296   36.476654 13.55886
+358 -6.8348827   35.18759  12.821555
+359 -6.41374     34.953217 11.68386
+360 -7.57707     37.482513 13.615317
+361 -8.04582     37.70224  12.289329
+362 -7.1473827   38.81064  14.237571
+363 -7.792947    34.407784 13.495884
+364 -8.305642    33.182198 12.866001
+365 -8.989236    33.493477 11.537876
+366 -8.771951    32.776924 10.541782
+367 -9.262673    32.479073 13.813267
+368 -9.838845    31.180246 13.256626
+369 -10.67869    30.428293 14.233189
+370 -11.000956   30.975168 15.336704
+371 -11.059549   29.256418 13.945103
+372 -9.825178    34.480938 11.479469
+373 -10.547834   34.827618 10.258766
+374 -9.58592     35.293926 9.165016
+375 -9.77635     34.97044  7.993141
+376 -11.592756   35.916485 10.533424
+377 -12.764631   35.40135  11.381813
+378 -12.920881   34.17332  11.503883
+379 -13.457991   36.233868 11.948219
+380 -8.595064    36.197735 9.535479
+381 -7.5940876   36.65916  8.563799
+382 -6.7884235   35.472637 8.016924
+383 -6.519869    35.414043 6.796221
+384 -6.671236    37.68455  9.218096
+385 -7.3438435   39.012676 9.506182
+386 -6.5491657   39.94041  10.399736
+387 -5.5921345   39.45213  11.024736
+388 -6.9251423   41.11229  10.516924
+389 -6.3698997   34.50645  8.900566
+390 -5.6228294   33.32481  8.480644
+391 -6.4529076   32.4752   7.528496
+392 -5.9475365   31.986921 6.527519
+393 -5.176052    32.514263 9.696465
+394 -7.688682    32.241776 7.9014807
+395 -8.582237    31.460524 7.0469885
+396 -8.640221    32.09041  5.650504
+397 -8.501671    31.373854 4.6446447
+398 -9.968956    31.392775 7.6719885
+399 -11.004112   30.615797 6.8614416
+400 -12.6642685  30.68904  7.530387
+401 -12.410362   30.015211 9.175895
+402 -8.855144    33.33609  5.5216866
+403 -8.955241    34.034332 4.232624
+404 -7.6368814   33.94461  3.4660225
+405 -7.6271157   33.675446 2.2502022
+406 -9.345866    35.50894  4.447468
+407 -10.634928   35.53824  5.0773506
+408 -9.423991    36.27066  3.1291084
+409 -6.503789    34.230072 4.208943
+410 -5.1854296   34.165985 3.5692945
+411 -4.9339647   32.779266 2.9491773
+412 -4.5604296   32.691376 1.7724195
+413 -4.101445    34.507782 4.594685
+414 -2.6951952   34.31125  4.0649
+415 -2.1190233   35.24997  3.2348218
+416 -1.943242    33.174774 4.389607
+417 -0.8299607   35.083954 2.748982
+418 -0.6737107   32.99411  3.9135327
+419 -0.107304454 33.943817 3.0907788
+420 1.181758     33.768036 2.6024976
+421 -5.172943    31.641857 3.732283
+422 -4.8921814   30.27467  3.2317948
+423 -5.8589783   29.847424 2.1233964
+424 -5.443939    29.141857 1.1810136
+425 -4.888214    29.26881  4.3890214
+426 -3.6421814   29.395763 5.2239823
+427 -3.5542908   29.727795 6.532576
+428 -2.274994    29.210217 4.764998
+429 -2.2359314   29.747326 6.9427323
+430 -1.4156189   29.454357 5.8685136
+431 -1.7085876   28.858654 3.5418534
+432 -0.028900206 29.33717  5.7903886
+433 -0.32186896  28.760998 3.4600663
+434 0.49844354   28.985607 4.579451
+435 -7.0819206   30.318245 2.1742291
+436 -8.024303    30.037483 1.085362
+437 -7.5628777   30.701546 -0.21346621
+438 -7.6654167   30.109505 -1.287685
+439 -9.430553    30.523323 1.4564556
+440 -10.104382   29.659065 2.5209088
+441 -11.481335   30.176033 2.9115338
+442 -11.832897   31.26307  2.5013776
+443 -12.203991   29.483284 3.6439557
+444 -7.0658236   31.96996  -0.09457961
+445 -6.587308    32.677967 -1.2859858
+446 -5.3421907   31.984608 -1.8426265
+447 -5.210355    31.857655 -3.0828607
+448 -6.290677    34.14281  -0.9539546
+449 -4.44812     31.509226 -0.9574008
+450 -3.2323      30.825632 -1.3895297
+451 -3.5716555   29.517038 -2.082889
+452 -2.9918215   29.194773 -3.1180453
+453 -2.319214    30.56074  -0.19324064
+454 -1.6990969   31.816843 0.4073453
+455 -0.67370623  32.739693 -0.7645297
+456 0.69348127   31.602    -0.97937346
+457 -4.5064516   28.83486  -1.5419835
+458 -4.9092836   27.565329 -2.1401281
+459 -5.5049872   27.788717 -3.526847
+460 -5.1924872   27.057516 -4.4741125
+461 -5.900495    26.847555 -1.2221593
+462 -6.266706    25.46572  -1.7275304
+463 -5.3853583   24.596579 -1.749503
+464 -7.4288154   25.260641 -2.1187658
+465 -6.3818836   28.780897 -3.6756513
+466 -6.992235    29.086073 -4.974479
+467 -5.9424305   29.49623  -6.0145187
+468 -6.0986805   29.170912 -7.201042
+469 -8.04204     30.194471 -4.8121257
+470 -9.296923    29.708632 -4.0858073
+471 -10.293016   30.853651 -3.8758466
+472 -11.523485   30.384901 -3.1287763
+473 -12.460985   31.488417 -2.826042
+474 -4.8455076   30.19433  -5.584951
+475 -3.7615232   30.616693 -6.4785056
+476 -2.7312498   29.513178 -6.71166
+477 -1.7498046   29.752436 -7.401357
+478 -3.0535154   31.866693 -5.9072165
+479 -2.9489768   28.312311 -6.1527042
+480 -2.065188    27.155085 -6.263788
+481 -0.74682844  27.413874 -5.5508976
+482 0.26879653   26.832819 -5.860956
+483 -1.871096    26.720514 -7.7188663
+#
+loop_
+_condition_InternalCoordinate_1_atom.idx0 
+_condition_InternalCoordinate_1_atom.val0 
+_condition_InternalCoordinate_1_atom.val1 
+_condition_InternalCoordinate_1_atom.val2 
+0   nan nan nan
+1   nan nan nan
+2   nan nan nan
+3   nan nan nan
+4   nan nan nan
+5   nan nan nan
+6   nan nan nan
+7   nan nan nan
+8   nan nan nan
+9   nan nan nan
+10  nan nan nan
+11  nan nan nan
+12  nan nan nan
+13  nan nan nan
+14  nan nan nan
+15  nan nan nan
+16  nan nan nan
+17  nan nan nan
+18  nan nan nan
+19  nan nan nan
+20  nan nan nan
+21  nan nan nan
+22  nan nan nan
+23  nan nan nan
+24  nan nan nan
+25  nan nan nan
+26  nan nan nan
+27  nan nan nan
+28  nan nan nan
+29  nan nan nan
+30  nan nan nan
+31  nan nan nan
+32  nan nan nan
+33  nan nan nan
+34  nan nan nan
+35  nan nan nan
+36  nan nan nan
+37  nan nan nan
+38  nan nan nan
+39  nan nan nan
+40  nan nan nan
+41  nan nan nan
+42  nan nan nan
+43  nan nan nan
+44  nan nan nan
+45  nan nan nan
+46  nan nan nan
+47  nan nan nan
+48  nan nan nan
+49  nan nan nan
+50  nan nan nan
+51  nan nan nan
+52  nan nan nan
+53  nan nan nan
+54  nan nan nan
+55  nan nan nan
+56  nan nan nan
+57  nan nan nan
+58  nan nan nan
+59  nan nan nan
+60  nan nan nan
+61  nan nan nan
+62  nan nan nan
+63  nan nan nan
+64  nan nan nan
+65  nan nan nan
+66  nan nan nan
+67  nan nan nan
+68  nan nan nan
+69  nan nan nan
+70  nan nan nan
+71  nan nan nan
+72  nan nan nan
+73  nan nan nan
+74  nan nan nan
+75  nan nan nan
+76  nan nan nan
+77  nan nan nan
+78  nan nan nan
+79  nan nan nan
+80  nan nan nan
+81  nan nan nan
+82  nan nan nan
+83  nan nan nan
+84  nan nan nan
+85  nan nan nan
+86  nan nan nan
+87  nan nan nan
+88  nan nan nan
+89  nan nan nan
+90  nan nan nan
+91  nan nan nan
+92  nan nan nan
+93  nan nan nan
+94  nan nan nan
+95  nan nan nan
+96  nan nan nan
+97  nan nan nan
+98  nan nan nan
+99  nan nan nan
+100 nan nan nan
+101 nan nan nan
+102 nan nan nan
+103 nan nan nan
+104 nan nan nan
+105 nan nan nan
+106 nan nan nan
+107 nan nan nan
+108 nan nan nan
+109 nan nan nan
+110 nan nan nan
+111 nan nan nan
+112 nan nan nan
+113 nan nan nan
+114 nan nan nan
+115 nan nan nan
+116 nan nan nan
+117 nan nan nan
+118 nan nan nan
+119 nan nan nan
+120 nan nan nan
+121 nan nan nan
+122 nan nan nan
+123 nan nan nan
+124 nan nan nan
+125 nan nan nan
+126 nan nan nan
+127 nan nan nan
+128 nan nan nan
+129 nan nan nan
+130 nan nan nan
+131 nan nan nan
+132 nan nan nan
+133 nan nan nan
+134 nan nan nan
+135 nan nan nan
+136 nan nan nan
+137 nan nan nan
+138 nan nan nan
+139 nan nan nan
+140 nan nan nan
+141 nan nan nan
+142 nan nan nan
+143 nan nan nan
+144 nan nan nan
+145 nan nan nan
+146 nan nan nan
+147 nan nan nan
+148 nan nan nan
+149 nan nan nan
+150 nan nan nan
+151 nan nan nan
+152 nan nan nan
+153 nan nan nan
+154 nan nan nan
+155 nan nan nan
+156 nan nan nan
+157 nan nan nan
+158 nan nan nan
+159 nan nan nan
+160 nan nan nan
+161 nan nan nan
+162 nan nan nan
+163 nan nan nan
+164 nan nan nan
+165 nan nan nan
+166 nan nan nan
+167 nan nan nan
+168 nan nan nan
+169 nan nan nan
+170 nan nan nan
+171 nan nan nan
+172 nan nan nan
+173 nan nan nan
+174 nan nan nan
+175 nan nan nan
+176 nan nan nan
+177 nan nan nan
+178 nan nan nan
+179 nan nan nan
+180 nan nan nan
+181 nan nan nan
+182 nan nan nan
+183 nan nan nan
+184 nan nan nan
+185 nan nan nan
+186 nan nan nan
+187 nan nan nan
+188 nan nan nan
+189 nan nan nan
+190 nan nan nan
+191 nan nan nan
+192 nan nan nan
+193 nan nan nan
+194 nan nan nan
+195 nan nan nan
+196 nan nan nan
+197 nan nan nan
+198 nan nan nan
+199 nan nan nan
+200 nan nan nan
+201 nan nan nan
+202 nan nan nan
+203 nan nan nan
+204 nan nan nan
+205 nan nan nan
+206 nan nan nan
+207 nan nan nan
+208 nan nan nan
+209 nan nan nan
+210 nan nan nan
+211 nan nan nan
+212 nan nan nan
+213 nan nan nan
+214 nan nan nan
+215 nan nan nan
+216 nan nan nan
+217 nan nan nan
+218 nan nan nan
+219 nan nan nan
+220 nan nan nan
+221 nan nan nan
+222 nan nan nan
+223 nan nan nan
+224 nan nan nan
+225 nan nan nan
+226 nan nan nan
+227 nan nan nan
+228 nan nan nan
+229 nan nan nan
+230 nan nan nan
+231 nan nan nan
+232 nan nan nan
+233 nan nan nan
+234 nan nan nan
+235 nan nan nan
+236 nan nan nan
+237 nan nan nan
+238 nan nan nan
+239 nan nan nan
+240 nan nan nan
+241 nan nan nan
+242 nan nan nan
+243 nan nan nan
+244 nan nan nan
+245 nan nan nan
+246 nan nan nan
+247 nan nan nan
+248 nan nan nan
+249 nan nan nan
+250 nan nan nan
+251 nan nan nan
+252 nan nan nan
+253 nan nan nan
+254 nan nan nan
+255 nan nan nan
+256 nan nan nan
+257 nan nan nan
+258 nan nan nan
+259 nan nan nan
+260 nan nan nan
+261 nan nan nan
+262 nan nan nan
+263 nan nan nan
+264 nan nan nan
+265 nan nan nan
+266 nan nan nan
+267 nan nan nan
+268 nan nan nan
+269 nan nan nan
+270 nan nan nan
+271 nan nan nan
+272 nan nan nan
+273 nan nan nan
+274 nan nan nan
+275 nan nan nan
+276 nan nan nan
+277 nan nan nan
+278 nan nan nan
+279 nan nan nan
+280 nan nan nan
+281 nan nan nan
+282 nan nan nan
+283 nan nan nan
+284 nan nan nan
+285 nan nan nan
+286 nan nan nan
+287 nan nan nan
+288 nan nan nan
+289 nan nan nan
+290 nan nan nan
+291 nan nan nan
+292 nan nan nan
+293 nan nan nan
+294 nan nan nan
+295 nan nan nan
+296 nan nan nan
+297 nan nan nan
+298 nan nan nan
+299 nan nan nan
+300 nan nan nan
+301 nan nan nan
+302 nan nan nan
+303 nan nan nan
+304 nan nan nan
+305 nan nan nan
+306 nan nan nan
+307 nan nan nan
+308 nan nan nan
+309 nan nan nan
+310 nan nan nan
+311 nan nan nan
+312 nan nan nan
+313 nan nan nan
+314 nan nan nan
+315 nan nan nan
+316 nan nan nan
+317 nan nan nan
+318 nan nan nan
+319 nan nan nan
+320 nan nan nan
+321 nan nan nan
+322 nan nan nan
+323 nan nan nan
+324 nan nan nan
+325 nan nan nan
+326 nan nan nan
+327 nan nan nan
+328 nan nan nan
+329 nan nan nan
+330 nan nan nan
+331 nan nan nan
+332 nan nan nan
+333 nan nan nan
+334 nan nan nan
+335 nan nan nan
+336 nan nan nan
+337 nan nan nan
+338 nan nan nan
+339 nan nan nan
+340 nan nan nan
+341 nan nan nan
+342 nan nan nan
+343 nan nan nan
+344 nan nan nan
+345 nan nan nan
+346 nan nan nan
+347 nan nan nan
+348 nan nan nan
+349 nan nan nan
+350 nan nan nan
+351 nan nan nan
+352 nan nan nan
+353 nan nan nan
+354 nan nan nan
+355 nan nan nan
+356 nan nan nan
+357 nan nan nan
+358 nan nan nan
+359 nan nan nan
+360 nan nan nan
+361 nan nan nan
+362 nan nan nan
+363 nan nan nan
+364 nan nan nan
+365 nan nan nan
+366 nan nan nan
+367 nan nan nan
+368 nan nan nan
+369 nan nan nan
+370 nan nan nan
+371 nan nan nan
+372 nan nan nan
+373 nan nan nan
+374 nan nan nan
+375 nan nan nan
+376 nan nan nan
+377 nan nan nan
+378 nan nan nan
+379 nan nan nan
+380 nan nan nan
+381 nan nan nan
+382 nan nan nan
+383 nan nan nan
+384 nan nan nan
+385 nan nan nan
+386 nan nan nan
+387 nan nan nan
+388 nan nan nan
+389 nan nan nan
+390 nan nan nan
+391 nan nan nan
+392 nan nan nan
+393 nan nan nan
+394 nan nan nan
+395 nan nan nan
+396 nan nan nan
+397 nan nan nan
+398 nan nan nan
+399 nan nan nan
+400 nan nan nan
+401 nan nan nan
+402 nan nan nan
+403 nan nan nan
+404 nan nan nan
+405 nan nan nan
+406 nan nan nan
+407 nan nan nan
+408 nan nan nan
+409 nan nan nan
+410 nan nan nan
+411 nan nan nan
+412 nan nan nan
+413 nan nan nan
+414 nan nan nan
+415 nan nan nan
+416 nan nan nan
+417 nan nan nan
+418 nan nan nan
+419 nan nan nan
+420 nan nan nan
+421 nan nan nan
+422 nan nan nan
+423 nan nan nan
+424 nan nan nan
+425 nan nan nan
+426 nan nan nan
+427 nan nan nan
+428 nan nan nan
+429 nan nan nan
+430 nan nan nan
+431 nan nan nan
+432 nan nan nan
+433 nan nan nan
+434 nan nan nan
+435 nan nan nan
+436 nan nan nan
+437 nan nan nan
+438 nan nan nan
+439 nan nan nan
+440 nan nan nan
+441 nan nan nan
+442 nan nan nan
+443 nan nan nan
+444 nan nan nan
+445 nan nan nan
+446 nan nan nan
+447 nan nan nan
+448 nan nan nan
+449 nan nan nan
+450 nan nan nan
+451 nan nan nan
+452 nan nan nan
+453 nan nan nan
+454 nan nan nan
+455 nan nan nan
+456 nan nan nan
+457 nan nan nan
+458 nan nan nan
+459 nan nan nan
+460 nan nan nan
+461 nan nan nan
+462 nan nan nan
+463 nan nan nan
+464 nan nan nan
+465 nan nan nan
+466 nan nan nan
+467 nan nan nan
+468 nan nan nan
+469 nan nan nan
+470 nan nan nan
+471 nan nan nan
+472 nan nan nan
+473 nan nan nan
+474 nan nan nan
+475 nan nan nan
+476 nan nan nan
+477 nan nan nan
+478 nan nan nan
+479 nan nan nan
+480 nan nan nan
+481 nan nan nan
+482 nan nan nan
+483 nan nan nan
+#
+loop_
+_chem_comp_atom.comp_id 
+_chem_comp_atom.atom_id 
+_chem_comp_atom.type_symbol 
+_chem_comp_atom.charge 
+_chem_comp_atom.pdbx_aromatic_flag 
+_chem_comp_atom.pdbx_leaving_atom_flag 
+_chem_comp_atom.pdbx_model_Cartn_x_ideal 
+_chem_comp_atom.pdbx_model_Cartn_y_ideal 
+_chem_comp_atom.pdbx_model_Cartn_z_ideal 
+ALA N    N 0 N N -0.9660000205039978   0.49300000071525574    1.5
+ALA CA   C 0 N N 0.25699999928474426   0.4180000126361847     0.6919999718666077
+ALA C    C 0 N N -0.09399999678134918  0.017000000923871994   -0.7160000205039978
+ALA O    O 0 N N -1.055999994277954    -0.6819999814033508    -0.9229999780654907
+ALA CB   C 0 N N 1.2039999961853027    -0.6200000047683716    1.2960000038146973
+ALA OXT  O 0 N Y 0.6610000133514404    0.4390000104904175     -1.7419999837875366
+ALA H    H 0 N N -1.3830000162124634   -0.42500001192092896   1.4819999933242798
+ALA H2   H 0 N Y -0.6759999990463257   0.6610000133514404     2.4519999027252197
+ALA HA   H 0 N N 0.7459999918937683    1.3919999599456787     0.6819999814033508
+ALA HB1  H 0 N N 1.4589999914169312    -0.33000001311302185   2.315999984741211
+ALA HB2  H 0 N N 0.7149999737739563    -1.593999981880188     1.3070000410079956
+ALA HB3  H 0 N N 2.11299991607666      -0.6759999990463257    0.6970000267028809
+ALA HXT  H 0 N Y 0.4350000023841858    0.18199999630451202    -2.6470000743865967
+ARG N    N 0 N N -0.4690000116825104   1.1100000143051147     -0.9929999709129333
+ARG CA   C 0 N N 0.004000000189989805  2.2939999103546143     -1.7079999446868896
+ARG C    C 0 N N -0.9070000052452087   2.5209999084472656     -2.9010000228881836
+ARG O    O 0 N N -1.8270000219345093   1.7890000343322754     -3.242000102996826
+ARG CB   C 0 N N 1.475000023841858     2.1500000953674316     -2.127000093460083
+ARG CG   C 0 N N 1.7450000047683716    1.0169999599456787     -3.130000114440918
+ARG CD   C 0 N N 3.2100000381469727    0.9539999961853027     -3.556999921798706
+ARG NE   N 0 N N 4.071000099182129     0.7260000109672546     -2.4210000038146973
+ARG CZ   C 0 N N 5.468999862670898     0.6240000128746033     -2.5280001163482666
+ARG NH1  N 0 N N 6.258999824523926     0.40400001406669617    -1.4049999713897705
+ARG NH2  N 1 N N 6.078000068664551     0.7440000176429749     -3.7730000019073486
+ARG OXT  O 0 N Y -0.5879999995231628   3.6589999198913574     -3.5739998817443848
+ARG H    H 0 N N -0.057999998331069946 0.902999997138977      -0.10899999737739563
+ARG H2   H 0 N Y -1.0240000486373901   0.4519999921321869     -1.49399995803833
+ARG HA   H 0 N N -0.10300000011920929  3.1519999504089355     -1.034000039100647
+ARG HB2  H 0 N N 2.0859999656677246    1.9880000352859497     -1.2300000190734863
+ARG HB3  H 0 N N 1.8140000104904175    3.0989999771118164     -2.562999963760376
+ARG HG2  H 0 N N 1.1360000371932983    1.1699999570846558     -4.0289998054504395
+ARG HG3  H 0 N N 1.4470000267028809    0.05400000140070915    -2.697999954223633
+ARG HD2  H 0 N N 3.3480000495910645    0.13300000131130219    -4.269000053405762
+ARG HD3  H 0 N N 3.505000114440918     1.8799999952316284     -4.061999797821045
+ARG HE   H 0 N N 3.6740000247955322    0.6269999742507935     -1.4789999723434448
+ARG HH11 H 0 N N 7.270999908447266     0.3310000002384186     -1.4839999675750732
+ARG HH12 H 0 N N 5.857999801635742     0.3070000112056732     -0.47600001096725464
+ARG HH21 H 0 N N 5.53000020980835      0.906000018119812      -4.613999843597412
+ARG HH22 H 0 N N 7.0879998207092285    0.675000011920929      -3.874000072479248
+ARG HXT  H 0 N Y -1.1490000486373901   3.8550000190734863     -4.355000019073486
+ASN N    N 0 N N -0.2930000126361847   1.6859999895095825     0.09399999678134918
+ASN CA   C 0 N N -0.4480000138282776   0.2919999957084656     -0.3400000035762787
+ASN C    C 0 N N -1.8459999561309814   -0.17900000512599945   -0.03099999949336052
+ASN O    O 0 N N -2.509999990463257    0.4020000100135803     0.7940000295639038
+ASN CB   C 0 N N 0.5619999766349792    -0.5879999995231628    0.4009999930858612
+ASN CG   C 0 N N 1.9600000381469727    -0.19699999690055847   -0.0020000000949949026
+ASN OD1  O 0 N N 2.131999969482422     0.6970000267028809     -0.8040000200271606
+ASN ND2  N 0 N N 3.0190000534057617    -0.8410000205039978    0.5270000100135803
+ASN OXT  O 0 N Y -2.3529999256134033   -1.2430000305175781    -0.6729999780654907
+ASN H    H 0 N N -0.9039999842643738   2.296999931335449      -0.4269999861717224
+ASN H2   H 0 N Y -0.453000009059906    1.7760000228881836     1.0859999656677246
+ASN HA   H 0 N N -0.27000001072883606  0.22300000488758087    -1.4129999876022339
+ASN HB2  H 0 N N 0.44200000166893005   -0.45100000500679016   1.4759999513626099
+ASN HB3  H 0 N N 0.3889999985694885    -1.6330000162124634    0.1459999978542328
+ASN HD21 H 0 N N 2.88100004196167      -1.555999994277954     1.1679999828338623
+ASN HD22 H 0 N N 3.9189999103546143    -0.5899999737739563    0.2680000066757202
+ASN HXT  H 0 N Y -3.253999948501587    -1.5080000162124634    -0.4410000145435333
+ASP N    N 0 N N -0.31700000166893005  1.687999963760376      0.06599999964237213
+ASP CA   C 0 N N -0.4699999988079071   0.28600001335144043    -0.3440000116825104
+ASP C    C 0 N N -1.8680000305175781   -0.18000000715255737   -0.028999999165534973
+ASP O    O 0 N N -2.5339999198913574   0.41499999165534973    0.7860000133514404
+ASP CB   C 0 N N 0.5389999747276306    -0.5799999833106995    0.4129999876022339
+ASP CG   C 0 N N 1.937999963760376     -0.19499999284744263   0.004000000189989805
+ASP OD1  O 0 N N 2.1089999675750732    0.6809999942779541     -0.8100000023841858
+ASP OD2  O 0 N N 2.992000102996826     -0.8259999752044678    0.5429999828338623
+ASP OXT  O 0 N Y -2.374000072479248    -1.25600004196167      -0.6520000100135803
+ASP H    H 0 N N -0.9279999732971191   2.2890000343322754     -0.46700000762939453
+ASP H2   H 0 N Y -0.4779999852180481   1.7949999570846558     1.055999994277954
+ASP HA   H 0 N N -0.2919999957084656   0.19900000095367432    -1.4160000085830688
+ASP HB2  H 0 N N 0.4189999997615814    -0.42500001192092896   1.4850000143051147
+ASP HB3  H 0 N N 0.367000013589859     -1.6299999952316284    0.17599999904632568
+ASP HD2  H 0 N N 3.86899995803833      -0.5450000166893005    0.25
+ASP HXT  H 0 N Y -3.2750000953674316   -1.5169999599456787    -0.41600000858306885
+GLN N    N 0 N N 1.8580000400543213    -0.14800000190734863   1.125
+GLN CA   C 0 N N 0.5170000195503235    0.45100000500679016    1.1119999885559082
+GLN C    C 0 N N -0.23600000143051147  0.02199999988079071    2.3440001010894775
+GLN O    O 0 N N -0.004999999888241291 -1.0490000247955322    2.8510000705718994
+GLN CB   C 0 N N -0.23600000143051147  -0.013000000268220901  -0.13500000536441803
+GLN CG   C 0 N N 0.5289999842643738    0.42100000381469727    -1.3849999904632568
+GLN CD   C 0 N N -0.21299999952316284  -0.035999998450279236  -2.614000082015991
+GLN OE1  O 0 N N -1.2519999742507935   -0.6499999761581421    -2.5
+GLN NE2  N 0 N N 0.2770000100135803    0.23600000143051147    -3.8389999866485596
+GLN OXT  O 0 N Y -1.1649999618530273   0.8309999704360962     2.878000020980835
+GLN H    H 0 N N 1.7289999723434448    -1.1480000019073486    1.1369999647140503
+GLN H2   H 0 N Y 2.2860000133514404    0.07800000160932541    0.23999999463558197
+GLN HA   H 0 N N 0.6050000190734863    1.5369999408721924     1.0989999771118164
+GLN HB2  H 0 N N -0.3240000009536743   -1.100000023841858     -0.12200000137090683
+GLN HB3  H 0 N N -1.2309999465942383   0.4309999942779541     -0.14399999380111694
+GLN HG2  H 0 N N 0.6169999837875366    1.5080000162124634     -1.3980000019073486
+GLN HG3  H 0 N N 1.5240000486373901    -0.023000000044703484  -1.375
+GLN HE21 H 0 N N -0.20000000298023224  -0.057999998331069946  -4.630000114440918
+GLN HE22 H 0 N N 1.1089999675750732    0.7269999980926514     -3.930000066757202
+GLN HXT  H 0 N Y -1.6490000486373901   0.5559999942779541     3.6689999103546143
+GLU N    N 0 N N 1.1990000009536743    1.8669999837875366     -0.11699999868869781
+GLU CA   C 0 N N 1.1380000114440918    0.5149999856948853     0.453000009059906
+GLU C    C 0 N N 2.364000082015991     -0.25999999046325684   0.04100000113248825
+GLU O    O 0 N N 3.009999990463257     0.09600000083446503    -0.9160000085830688
+GLU CB   C 0 N N -0.11299999803304672  -0.20000000298023224   -0.06199999898672104
+GLU CG   C 0 N N -1.3600000143051147   0.5170000195503235     0.460999995470047
+GLU CD   C 0 N N -2.5929999351501465   -0.18700000643730164   -0.04600000008940697
+GLU OE1  O 0 N N -2.484999895095825    -1.1610000133514404    -0.753000020980835
+GLU OE2  O 0 N N -3.811000108718872    0.26899999380111694    0.28700000047683716
+GLU OXT  O 0 N Y 2.736999988555908     -1.3450000286102295    0.7369999885559082
+GLU H    H 0 N N 1.2369999885559082    1.8339999914169312     -1.125
+GLU H2   H 0 N Y 0.42100000381469727   2.427000045776367      0.19699999690055847
+GLU HA   H 0 N N 1.0980000495910645    0.5799999833106995     1.5399999618530273
+GLU HB2  H 0 N N -0.11699999868869781  -0.18700000643730164   -1.1519999504089355
+GLU HB3  H 0 N N -0.11299999803304672  -1.2309999465942383    0.289000004529953
+GLU HG2  H 0 N N -1.3569999933242798   0.5040000081062317     1.5509999990463257
+GLU HG3  H 0 N N -1.3600000143051147   1.5479999780654907     0.10899999737739563
+GLU HE2  H 0 N N -4.571000099182129    -0.2150000035762787    -0.06199999898672104
+GLU HXT  H 0 N Y 3.5299999713897705    -1.809000015258789     0.4350000023841858
+GLY N    N 0 N N 1.930999994277954     0.09000000357627869    -0.03400000184774399
+GLY CA   C 0 N N 0.7609999775886536    -0.7990000247955322    -0.00800000037997961
+GLY C    C 0 N N -0.49799999594688416  0.028999999165534973   -0.004999999888241291
+GLY O    O 0 N N -0.42899999022483826  1.2350000143051147     -0.023000000044703484
+GLY OXT  O 0 N Y -1.6970000267028809   -0.5740000009536743    0.017999999225139618
+GLY H    H 0 N N 1.909999966621399     0.7379999756813049     0.7379999756813049
+GLY H2   H 0 N Y 2.7880001068115234    -0.44200000166893005   -0.03700000047683716
+GLY HA2  H 0 N N 0.7720000147819519    -1.440000057220459     -0.8889999985694885
+GLY HA3  H 0 N N 0.7929999828338623    -1.4149999618530273    0.890999972820282
+GLY HXT  H 0 N Y -2.4769999980926514   -0.0020000000949949026 0.01899999938905239
+HIS N    N 0 N N -0.03999999910593033  -1.2100000381469727    0.05299999937415123
+HIS CA   C 0 N N 1.1720000505447388    -1.7089999914169312    0.6520000100135803
+HIS C    C 0 N N 1.0829999446868896    -3.2070000171661377    0.9049999713897705
+HIS O    O 0 N N 0.03999999910593033   -3.7699999809265137    1.222000002861023
+HIS CB   C 0 N N 1.4839999675750732    -0.9750000238418579    1.9620000123977661
+HIS CG   C 0 Y N 2.940000057220459     -1.059999942779541     2.3529999256134033
+HIS ND1  N 1 Y N 3.380000114440918     -2.075000047683716     3.128999948501587
+HIS CD2  C 0 Y N 3.9600000381469727    -0.25099998712539673   2.0460000038146973
+HIS CE1  C 0 Y N 4.692999839782715     -1.9079999923706055    3.316999912261963
+HIS NE2  N 0 Y N 5.058000087738037     -0.8009999990463257    2.6619999408721924
+HIS OXT  O 0 N Y 2.246999979019165     -3.881999969482422     0.7440000176429749
+HIS H    H 0 N N -0.10199999809265137  -1.1549999713897705    -0.949999988079071
+HIS H2   H 0 N Y -0.7149999737739563   -0.7409999966621399    0.6340000033378601
+HIS HA   H 0 N N 1.965000033378601     -1.5579999685287476    -0.08900000154972076
+HIS HB2  H 0 N N 1.215000033378601     0.08699999749660492    1.878999948501587
+HIS HB3  H 0 N N 0.859000027179718     -1.3680000305175781    2.7750000953674316
+HIS HD1  H 0 N N 2.828000068664551     -2.8380000591278076    3.510999917984009
+HIS HD2  H 0 N N 4.107999801635742     0.6470000147819519     1.4789999723434448
+HIS HE1  H 0 N N 5.340000152587891     -2.549999952316284     3.8919999599456787
+HIS HE2  H 0 N N 6.001999855041504     -0.42800000309944153   2.627000093460083
+HIS HXT  H 0 N Y 2.187999963760376     -4.8480000495910645    0.9010000228881836
+ILE N    N 0 N N -1.944000005722046    0.33500000834465027    -0.34299999475479126
+ILE CA   C 0 N N -0.4869999885559082   0.5189999938011169     -0.36899998784065247
+ILE C    C 0 N N 0.06599999964237213   -0.03200000151991844   -1.656999945640564
+ILE O    O 0 N N -0.48399999737739563  -0.9580000042915344    -2.203000068664551
+ILE CB   C 0 N N 0.14000000059604645   -0.21899999678134918   0.8140000104904175
+ILE CG1  C 0 N N -0.42100000381469727  0.3409999907016754     2.121999979019165
+ILE CG2  C 0 N N 1.6579999923706055    -0.027000000700354576  0.7879999876022339
+ILE CD1  C 0 N N 0.20600000023841858   -0.3970000147819519    3.305000066757202
+ILE OXT  O 0 N Y 1.1710000038146973    0.5040000081062317     -2.197000026702881
+ILE H    H 0 N N -2.111999988555908    -0.656000018119812     -0.4099999964237213
+ILE H2   H 0 N Y -2.25600004196167     0.621999979019165      0.5720000267028809
+ILE HA   H 0 N N -0.2529999911785126   1.5820000171661377     -0.29899999499320984
+ILE HB   H 0 N N -0.09200000017881393  -1.281000018119812     0.7440000176429749
+ILE HG12 H 0 N N -1.5019999742507935   0.20399999618530273    2.1410000324249268
+ILE HG13 H 0 N N -0.18799999356269836  1.402999997138977      2.191999912261963
+ILE HG21 H 0 N N 1.8910000324249268    1.034000039100647      0.8569999933242798
+ILE HG22 H 0 N N 2.1050000190734863    -0.5540000200271606    1.63100004196167
+ILE HG23 H 0 N N 2.059000015258789     -0.4269999861717224    -0.14300000667572021
+ILE HD11 H 0 N N -0.19300000369548798  0.0010000000474974513  4.236999988555908
+ILE HD12 H 0 N N -0.026000000536441803 -1.4600000381469727    3.234999895095825
+ILE HD13 H 0 N N 1.2869999408721924    -0.26100000739097595   3.2860000133514404
+ILE HXT  H 0 N Y 1.5269999504089355    0.15000000596046448    -3.0239999294281006
+LEU N    N 0 N N -1.6610000133514404   0.6269999742507935     -0.4059999883174896
+LEU CA   C 0 N N -0.20499999821186066  0.4410000145435333     -0.46700000762939453
+LEU C    C 0 N N 0.18000000715255737   -0.054999999701976776  -1.8359999656677246
+LEU O    O 0 N N -0.5910000205039978   -0.7310000061988831    -2.4739999771118164
+LEU CB   C 0 N N 0.22100000083446503   -0.5830000042915344    0.5849999785423279
+LEU CG   C 0 N N -0.17000000178813934  -0.07900000363588333   1.9759999513626099
+LEU CD1  C 0 N N 0.25600001215934753   -1.1039999723434448    3.0290000438690186
+LEU CD2  C 0 N N 0.5260000228881836    1.253999948501587      2.25
+LEU OXT  O 0 N Y 1.3819999694824219    0.2540000081062317     -2.3480000495910645
+LEU H    H 0 N N -2.0769999027252197   -0.2720000147819519    -0.5920000076293945
+LEU H2   H 0 N Y -1.8839999437332153   0.8579999804496765     0.550000011920929
+LEU HA   H 0 N N 0.29100000858306885   1.3910000324249268     -0.2709999978542328
+LEU HB2  H 0 N N 1.3009999990463257    -0.722000002861023     0.5400000214576721
+LEU HB3  H 0 N N -0.2750000059604645   -1.534000039100647     0.38999998569488525
+LEU HG   H 0 N N -1.25                 0.057999998331069946   2.0209999084472656
+LEU HD11 H 0 N N -0.02199999988079071  -0.7450000047683716    4.019000053405762
+LEU HD12 H 0 N N -0.23999999463558197  -2.055000066757202     2.8329999446868896
+LEU HD13 H 0 N N 1.3359999656677246    -1.2430000305175781    2.9839999675750732
+LEU HD21 H 0 N N 1.6059999465942383    1.1150000095367432     2.2049999237060547
+LEU HD22 H 0 N N 0.22200000286102295   1.9839999675750732     1.5
+LEU HD23 H 0 N N 0.24699999392032623   1.6130000352859497     3.240999937057495
+LEU HXT  H 0 N Y 1.6299999952316284    -0.06400000303983688   -3.2260000705718994
+LYS N    N 0 N N 1.4220000505447388    1.7960000038146973     0.1979999989271164
+LYS CA   C 0 N N 1.3940000534057617    0.35499998927116394    0.48399999737739563
+LYS C    C 0 N N 2.6570000648498535    -0.2840000092983246    -0.03200000151991844
+LYS O    O 0 N N 3.315999984741211     0.2750000059604645     -0.8759999871253967
+LYS CB   C 0 N N 0.18400000035762787   -0.27799999713897705   -0.20600000023841858
+LYS CG   C 0 N N -1.1019999980926514   0.28200000524520874    0.40700000524520874
+LYS CD   C 0 N N -2.312999963760376    -0.35100001096725464   -0.28299999237060547
+LYS CE   C 0 N N -3.5980000495910645   0.20800000429153442    0.32899999618530273
+LYS NZ   N 1 N N -4.761000156402588    -0.4000000059604645    -0.3319999873638153
+LYS OXT  O 0 N Y 3.049999952316284     -1.4759999513626099    0.44600000977516174
+LYS H    H 0 N N 1.4889999628067017    1.8910000324249268     -0.8040000200271606
+LYS H2   H 0 N Y 0.5210000276565552    2.1619999408721924     0.46399998664855957
+LYS HA   H 0 N N 1.3220000267028809    0.20000000298023224    1.559999942779541
+LYS HB2  H 0 N N 0.20999999344348907   -0.04699999839067459   -1.2699999809265137
+LYS HB3  H 0 N N 0.210999995470047     -1.3589999675750732    -0.06800000369548798
+LYS HG2  H 0 N N -1.128000020980835    0.05000000074505806    1.4709999561309814
+LYS HG3  H 0 N N -1.1299999952316284   1.3630000352859497     0.26899999380111694
+LYS HD2  H 0 N N -2.2869999408721924   -0.11999999731779099   -1.3480000495910645
+LYS HD3  H 0 N N -2.2850000858306885   -1.4320000410079956    -0.14499999582767487
+LYS HE2  H 0 N N -3.625                -0.023000000044703484  1.3940000534057617
+LYS HE3  H 0 N N -3.625999927520752    1.2890000343322754     0.19200000166893005
+LYS HZ1  H 0 N N -4.736000061035156    -0.1850000023841858    -1.3179999589920044
+LYS HZ2  H 0 N N -4.735000133514404    -1.399999976158142     -0.20499999821186066
+LYS HZ3  H 0 N N -5.609000205993652    -0.03099999949336052   0.07100000232458115
+LYS HXT  H 0 N Y 3.8610000610351562    -1.8860000371932983    0.11500000208616257
+MET N    N 0 N N -1.815999984741211    0.1420000046491623     -1.1660000085830688
+MET CA   C 0 N N -0.3919999897480011   0.49900001287460327    -1.2139999866485596
+MET C    C 0 N N 0.20600000023841858   0.0020000000949949026  -2.503999948501587
+MET O    O 0 N N -0.23600000143051147  -0.9890000224113464    -3.0329999923706055
+MET CB   C 0 N N 0.33399999141693115   -0.14499999582767487   -0.03200000151991844
+MET CG   C 0 N N -0.27300000190734863  0.35899999737739563    1.2769999504089355
+MET SD   S 0 N N 0.5889999866485596    -0.4050000011920929    2.677999973297119
+MET CE   C 0 N N -0.3140000104904175   0.3529999852180481     4.056000232696533
+MET OXT  O 0 N Y 1.2319999933242798    0.6610000133514404     -3.065999984741211
+MET H    H 0 N N -1.8650000095367432   -0.8640000224113464    -1.2200000286102295
+MET H2   H 0 N Y -2.1489999294281006   0.39899998903274536    -0.24799999594688416
+MET HA   H 0 N N -0.28700000047683716  1.5820000171661377     -1.1579999923706055
+MET HB2  H 0 N N 1.3910000324249268    0.11900000274181366    -0.06800000369548798
+MET HB3  H 0 N N 0.2290000021457672    -1.2289999723434448    -0.08799999952316284
+MET HG2  H 0 N N -1.3300000429153442   0.09399999678134918    1.312999963760376
+MET HG3  H 0 N N -0.1679999977350235   1.4420000314712524     1.3329999446868896
+MET HE1  H 0 N N 0.09000000357627869   -0.009999999776482582  5.0
+MET HE2  H 0 N N -0.2070000022649765   1.4359999895095825     4.007999897003174
+MET HE3  H 0 N N -1.36899995803833     0.08799999952316284    3.98799991607666
+MET HXT  H 0 N Y 1.6160000562667847    0.34200000762939453    -3.8940000534057617
+SER N    N 0 N N 1.524999976158142     0.49300000071525574    -0.6079999804496765
+SER CA   C 0 N N 0.10000000149011612   0.4690000116825104     -0.25200000405311584
+SER C    C 0 N N -0.05299999937415123  0.004000000189989805   1.1729999780654907
+SER O    O 0 N N 0.7509999871253967    -0.7599999904632568    1.6490000486373901
+SER CB   C 0 N N -0.6420000195503235   -0.48899999260902405   -1.184000015258789
+SER OG   O 0 N N -0.4959999918937683   -0.04899999871850014   -2.5350000858306885
+SER OXT  O 0 N Y -1.0839999914169312   0.4399999976158142     1.9129999876022339
+SER H    H 0 N N 1.8669999837875366    -0.4490000009536743    -0.49900001287460327
+SER H2   H 0 N Y 1.5740000009536743    0.7070000171661377     -1.593000054359436
+SER HA   H 0 N N -0.3160000145435333   1.4709999561309814     -0.3540000021457672
+SER HB2  H 0 N N -0.22499999403953552  -1.4910000562667847    -1.0809999704360962
+SER HB3  H 0 N N -1.6990000009536743   -0.5070000290870667    -0.9200000166893005
+SER HG   H 0 N N -0.9779999852180481   -0.6790000200271606    -3.0880000591278076
+SER HXT  H 0 N Y -1.1829999685287476   0.1420000046491623     2.828000068664551
+THR N    N 0 N N 1.5429999828338623    -0.7020000219345093    0.4300000071525574
+THR CA   C 0 N N 0.12200000137090683   -0.7059999704360962    0.0560000017285347
+THR C    C 0 N N -0.03799999877810478  -0.09000000357627869   -1.309000015258789
+THR O    O 0 N N 0.7319999933242798    0.7609999775886536     -1.6829999685287476
+THR CB   C 0 N N -0.675000011920929    0.10400000214576721    1.0789999961853027
+THR OG1  O 0 N N -0.19300000369548798  1.4479999542236328     1.1030000448226929
+THR CG2  C 0 N N -0.5109999775886536   -0.5210000276565552    2.4660000801086426
+THR OXT  O 0 N Y -1.0390000343322754   -0.4880000054836273    -2.109999895095825
+THR H    H 0 N N 1.8389999866485596    0.26100000739097595    0.4339999854564667
+THR H2   H 0 N Y 1.593000054359436     -1.024999976158142     1.3849999904632568
+THR HA   H 0 N N -0.24500000476837158  -1.7319999933242798    0.03799999877810478
+THR HB   H 0 N N -1.7289999723434448   0.10100000351667404    0.8019999861717224
+THR HG1  H 0 N N 0.7400000095367432    1.406000018119812      1.3519999980926514
+THR HG21 H 0 N N -1.0800000429153442   0.0560000017285347     3.194000005722046
+THR HG22 H 0 N N -0.8790000081062317   -1.5470000505447388    2.447999954223633
+THR HG23 H 0 N N 0.5419999957084656    -0.5180000066757202    2.743000030517578
+THR HXT  H 0 N Y -1.1430000066757202   -0.09200000017881393   -2.9860000610351562
+TRP N    N 0 N N 1.277999997138977     1.121000051498413      2.059000015258789
+TRP CA   C 0 N N -0.00800000037997961  0.4169999957084656     1.9700000286102295
+TRP C    C 0 N N -0.49000000953674316  0.07599999755620956    3.3570001125335693
+TRP O    O 0 N N 0.30799999833106995   -0.12999999523162842   4.239999771118164
+TRP CB   C 0 N N 0.1679999977350235    -0.8679999709129333    1.1610000133514404
+TRP CG   C 0 Y N 0.6499999761581421    -0.5260000228881836    -0.22499999403953552
+TRP CD1  C 0 Y N 1.9279999732971191    -0.4180000126361847    -0.621999979019165
+TRP CD2  C 0 Y N -0.1860000044107437   -0.25600001215934753   -1.3960000276565552
+TRP NE1  N 0 Y N 1.9780000448226929    -0.0949999988079071    -1.9509999752044678
+TRP CE2  C 0 Y N 0.7009999752044678    0.014000000432133675   -2.4539999961853027
+TRP CE3  C 0 Y N -1.5640000104904175   -0.20999999344348907   -1.6150000095367432
+TRP CZ2  C 0 Y N 0.1899999976158142    0.3140000104904175     -3.7119998931884766
+TRP CZ3  C 0 Y N -2.0439999103546143   0.0860000029206276     -2.8589999675750732
+TRP CH2  C 0 Y N -1.1729999780654907   0.3479999899864197     -3.9070000648498535
+TRP OXT  O 0 N Y -1.805999994277954    0.0010000000474974513  3.609999895095825
+TRP H    H 0 N N 1.9210000038146973    0.49300000071525574    2.5179998874664307
+TRP H2   H 0 N Y 1.6109999418258667    1.2369999885559082     1.1130000352859497
+TRP HA   H 0 N N -0.7400000095367432   1.0579999685287476     1.4789999723434448
+TRP HB2  H 0 N N 0.8999999761581421    -1.5089999437332153    1.6519999504089355
+TRP HB3  H 0 N N -0.7860000133514404   -1.3899999856948853    1.0950000286102295
+TRP HD1  H 0 N N 2.7890000343322754    -0.5640000104904175    0.012000000104308128
+TRP HE1  H 0 N N 2.7909998893737793    0.035999998450279236   -2.4619998931884766
+TRP HE3  H 0 N N -2.247999906539917    -0.4129999876022339    -0.8040000200271606
+TRP HZ2  H 0 N N 0.8600000143051147    0.5210000276565552     -4.533999919891357
+TRP HZ3  H 0 N N -3.109999895095825    0.11599999666213989    -3.0290000438690186
+TRP HH2  H 0 N N -1.5670000314712524   0.5820000171661377     -4.885000228881836
+TRP HXT  H 0 N Y -2.115000009536743    -0.21699999272823334   4.5
+TYR N    N 0 N N 1.3200000524520874    0.9520000219345093     1.4279999732971191
+TYR CA   C 0 N N -0.017999999225139618 0.42899999022483826    1.7339999675750732
+TYR C    C 0 N N -0.10300000011920929  0.09399999678134918    3.2009999752044678
+TYR O    O 0 N N 0.8859999775886536    -0.2540000081062317    3.7990000247955322
+TYR CB   C 0 N N -0.27399998903274536  -0.8309999704360962    0.9070000052452087
+TYR CG   C 0 Y N -0.1889999955892563   -0.4959999918937683    -0.5590000152587891
+TYR CD1  C 0 Y N 1.0219999551773071    -0.5889999866485596    -1.218999981880188
+TYR CD2  C 0 Y N -1.3240000009536743   -0.10199999809265137   -1.24399995803833
+TYR CE1  C 0 Y N 1.1030000448226929    -0.28200000524520874   -2.562999963760376
+TYR CE2  C 0 Y N -1.246999979019165    0.20999999344348907    -2.5869998931884766
+TYR CZ   C 0 Y N -0.03200000151991844  0.11800000071525574    -3.252000093460083
+TYR OH   O 0 N N 0.04399999976158142   0.41999998688697815    -4.573999881744385
+TYR OXT  O 0 N Y -1.2790000438690186   0.18400000035762787    3.8420000076293945
+TYR H    H 0 N N 1.9769999980926514    0.22499999403953552    1.6690000295639038
+TYR H2   H 0 N Y 1.3650000095367432    1.062999963760376      0.4259999990463257
+TYR HA   H 0 N N -0.7670000195503235   1.1829999685287476     1.4889999628067017
+TYR HB2  H 0 N N 0.4729999899864197    -1.5850000381469727    1.1519999504089355
+TYR HB3  H 0 N N -1.2680000066757202   -1.218999981880188     1.1339999437332153
+TYR HD1  H 0 N N 1.9049999713897705    -0.9020000100135803    -0.6830000281333923
+TYR HD2  H 0 N N -2.2690000534057617   -0.03099999949336052   -0.7269999980926514
+TYR HE1  H 0 N N 2.0490000247955322    -0.3540000021457672    -3.078000068664551
+TYR HE2  H 0 N N -2.131999969482422    0.5230000019073486     -3.121000051498413
+TYR HH   H 0 N N -0.12300000339746475  -0.39899998903274536   -5.059000015258789
+TYR HXT  H 0 N Y -1.3329999446868896   -0.029999999329447746  4.783999919891357
+VAL N    N 0 N N 1.5640000104904175    -0.6420000195503235    0.45399999618530273
+VAL CA   C 0 N N 0.14499999582767487   -0.6980000138282776    0.07900000363588333
+VAL C    C 0 N N -0.03700000047683716  -0.09300000220537186   -1.2879999876022339
+VAL O    O 0 N N 0.703000009059906     0.7839999794960022     -1.6640000343322754
+VAL CB   C 0 N N -0.6819999814033508   0.0860000029206276     1.0980000495910645
+VAL CG1  C 0 N N -0.4970000088214874   -0.527999997138977     2.486999988555908
+VAL CG2  C 0 N N -0.21799999475479126  1.5429999828338623     1.11899995803833
+VAL OXT  O 0 N Y -1.0219999551773071   -0.5289999842643738    -2.0889999866485596
+VAL H    H 0 N N 1.8250000476837158    0.3319999873638153     0.45500001311302185
+VAL H2   H 0 N Y 1.6239999532699585    -0.9589999914169312    1.409999966621399
+VAL HA   H 0 N N -0.1860000044107437   -1.7359999418258667    0.06400000303983688
+VAL HB   H 0 N N -1.7359999418258667   0.04399999976158142    0.8199999928474426
+VAL HG11 H 0 N N -1.0870000123977661   0.03099999949336052    3.2139999866485596
+VAL HG12 H 0 N N -0.828000009059906    -1.565999984741211     2.4719998836517334
+VAL HG13 H 0 N N 0.5550000071525574    -0.4860000014305115    2.765000104904175
+VAL HG21 H 0 N N 0.8349999785423279    1.5850000381469727     1.3969999551773071
+VAL HG22 H 0 N N -0.3499999940395355   1.9809999465942383     0.12999999523162842
+VAL HG23 H 0 N N -0.8080000281333923   2.1029999256134033     1.8450000286102295
+VAL HXT  H 0 N Y -1.1390000581741333   -0.14000000059604645   -2.9670000076293945
+#
