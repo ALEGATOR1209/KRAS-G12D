@@ -5,16 +5,15 @@ hydra:
   searchpath:
   - file://${oc.env:PROJECT_ROOT}/configs
 inputs: /mnt/w/kse/term-4/sbdd/project/workflow/rfd4/rf4d_spec.yaml
-out_dir: 2026-12-12_12-31
+out_dir: 2026-12-13_01-03
 run_name_: g12d_asp6_focused
-num_replicates: 100
+num_replicates: 250
 batch_size: 1
 metrics_tags:
 - design
 - ppi_refolding
 - apo_refolding
 - off_target_refolding
-- hotspot_conditioning
 metrics:
   refolding_oracles:
     oracle_off_target:

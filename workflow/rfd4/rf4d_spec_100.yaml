@@ -1,0 +1,15 @@
+global_args:
+  input_as_annotated_cif: false
+peptide_binder:
+  input: /mnt/w/kse/term-4/sbdd/project/data/cif/MHC-I_KRAS-G12D.cif
+  contig: A1-276, /0, B1-99, /0, C1-10, /0, BINDER:10-150
+  conditions:
+    C_CRD:
+      true:
+      - select: sel('[A, B, C]/*/*/[N,CA,C,O]') and not has_nan_coord()
+    C_SEQ:
+      true:
+      - select: sel('[A, B, C]')
+    C_HOT:
+      true:
+      - select: sel('C/*/[6]/[CB,CG,OD1,OD2]')
